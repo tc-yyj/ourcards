@@ -1,0 +1,28 @@
+#stage{height:calc(100% - 43px);bottom:43px}
+#game{position:fixed;left:50%;top:50%}
+.bs-team-mark{display:none}
+.scene-title{left:52%;transform:translateX(-50%)}
+.scene-title>span:last-child{display:none}
+.card-rules{font-size:12px;line-height:1.6;padding-top:8px}
+.card-title{font-size:13px}
+.card-title.long{font-size:12px}
+.card-bottom{font-size:10px}
+.footer{font-size:11px}
+.topbar .turn-badge{position:static;color:#c8d8ce;border-color:#9abbb241;padding-left:17px;min-width:115px;gap:9px}
+.topbar .turn-badge b{font-size:25px;color:#eee3c7}
+.bs-cutin-copy{left:49%;z-index:4}
+.bs-cutin-copy i{display:none}
+.card{width:158px;flex-basis:158px}
+.card{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
+.card-header,.card-art,.card-rules{flex-shrink:0}
+.card-rules{font-size:13px;line-height:1.5}
+.card-header{height:46px}
+.card-art{height:48px}
+.card-rules{height:71px}
+#game[data-small="true"] .card-header{height:47px}
+#game[data-small="true"] .card-title{font-size:16px;line-height:1.25}
+#game[data-small="true"] .card-title.long{font-size:14px}
+#game[data-small="true"] .card-art{height:31px}
+#game[data-small="true"] .card-art svg{height:32px}
+#game[data-small="true"] .card-rules{font-size:15px;line-height:1.35;height:94px;padding-top:5px}
+#game[data-small="true"] .card-bottom{font-size:12px;bottom:7px;padding-top:3px}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Our Cards · 夜航排练</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="actors.css">
+  <link rel="stylesheet" href="layout-fixes.css">
+  <script defer src="data.js"></script>
+  <script defer src="engine.js"></script>
+  <script defer src="assets/sprite-manifest.js"></script>
+  <script defer src="actors.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main id="game" aria-label="Our Cards 战斗">
+    <div class="grain" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">◈</span><div><b>OUR CARDS</b><span>夜航排练 <i>／</i> 甲板</span></div></div>
+      <div class="party-health"><div class="health-label"><span>队伍生命</span><b id="hp-value">72 <small>/ 90</small></b></div><div class="health-track"><div id="hp-fill"></div><div id="hp-preview"></div></div></div>
+      <div class="shared-block" title="全队共享格挡，下回合开始清除"><span class="shield-icon">◇</span><div><span>共享格挡</span><b id="block-value">0</b></div></div>
+      <div class="turn-badge"><span id="phase-label">你的回合</span><b id="turn-value">01</b></div>
+      <nav class="toolbar" aria-label="战斗工具"><button id="demo-button" title="观看一次自动出牌演示">▶ 演示</button><button id="sound-button" aria-label="关闭音效" title="切换音效">♫</button><button id="help-button" aria-label="查看操作" title="操作说明">?</button><button id="settings-button" aria-label="排练设置" title="排练设置">⚙</button></nav>
+    </header>
+    <section class="battlefield" aria-label="战场">
+      <div class="scene-bg" aria-hidden="true"></div><div class="ambient-beam" aria-hidden="true"></div>
+      <div class="scene-title"><span class="live-dot"></span><b>甲板上的第一次合奏</b><span>黄昏航线 · 演出准备中</span></div>
+      <div id="stage"></div>
+      <div id="turn-announcement" aria-live="polite"></div>
+      <div id="action-caption" aria-live="polite"></div>
+      <div class="battle-bottom">
+        <div class="bond-line"><span class="bond-caption">合奏线路</span><span id="chain-soyo" class="chain-member soyo"><i></i>素世</span><span id="chain-link">──</span><span id="chain-taki" class="chain-member taki"><i></i>立希</span><span id="bond-description">交替打出个人牌，衔接「稳定拍点」</span></div>
+        <div id="counter-chip" class="counter-chip">反击待命 <b>0</b></div>
+      </div>
+    </section>
+    <section class="command-area" aria-label="手牌与行动">
+      <div class="hand-divider"><span>YOUR HAND</span><i></i><span id="hand-count">5 张手牌</span></div>
+      <div class="energy-panel"><div class="energy-orbit"><span id="energy-value">4</span><span class="energy-spark" aria-hidden="true">✦</span></div><b>能量</b><span id="energy-recovery">每回合恢复 3</span></div>
+      <div id="hand" class="hand" role="group" aria-label="手牌"></div>
+      <div class="turn-controls"><button id="end-turn" class="end-turn"><span>结束回合</span><b>→</b><small>SPACE</small></button><div class="pile-links"><button id="draw-button">抽牌 <b id="draw-count">0</b></button><button id="discard-button">弃牌 <b id="discard-count">0</b></button></div><button id="exhaust-button" class="exhaust-link">消耗 <span id="exhaust-count">0</span></button></div>
+    </section>
+    <footer class="footer"><span id="instruction">悬停查看 · 点击出牌 · 点击敌人切换目标</span><button id="log-button">战斗记录 <span>↗</span></button></footer>
+    <div id="preview" class="preview" hidden></div>
+    <div id="toast" class="toast" role="status"></div>
+    <div id="overlay" class="overlay" hidden><section id="dialog" class="dialog" role="dialog" aria-modal="true"></section></div>
+    <div id="loading" class="loading"><span>OUR CARDS</span><p>正在准备甲板排练…</p></div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,18 @@
+Use case: stylized-concept. Production asset: a genuinely transparent, wide 2D game sprite sheet, precisely 2 rows and 6 equal-width columns, 12 separate full-body sprites, aspect ratio 3:1, ideally 3072x1024. This is a redesigned motion-pose sheet using the two input images only as identity/costume references, not copying their stiff presentation.
+Reference image 1 is Soyo: long wavy light brown hair, blue-gray eyes, navy blue sailor school uniform with white stripes, gray-blue ribbon, navy pleated skirt, dark knee socks, brown shoes. Reference image 2 is Taki: long deep plum hair with side bangs, purple eyes, beige school cardigan and matching skirt, white collar with red ribbon, lavender-gray socks and brown loafers. Keep these two costumes absolutely stable across their own six frames. Do NOT change either girl's clothing into the other girl's.
+Style: roughly 3-head-tall chibi, confident dark ink outlines, controlled flat colors, only two-level cel shading, expressive brows, eyes and mouths, much less generic blush or glossy highlights, no soft glow. All sprites three-quarter facing screen RIGHT. No scenery. No ground shadows. No motion streaks or particles. Actual transparent alpha, not a printed checkerboard. Full body and both shoes completely visible. Generous transparent gaps so no pose touches another cell. Each pose occupies about 80% of the cell height, feet aligned along one consistent baseline within each row. Same character scale throughout.
+ROW 1 ONLY Soyo, same girl six times, left to right:
+1 idle: restrained upright stance, calm controlled face, hands loosely composed near waist.
+2 prepare: knees slightly bend, shoulders gather, one hand draws toward chest, focused gaze.
+3 action: a small deliberate forward step, right hand extends decisively toward a target, hair follows, composed stern expression.
+4 guard: weight back, forearms raised in a clear blocking silhouette, eyes alert.
+5 hit: torso recoils, knees flex and shoulder pulled back, eyes momentarily closed, mouth tight; still feet visible.
+6 burst: strong planted stance, upper body forward, one arm dramatically extended, angry wide-open mouth and sharp eyes, control finally breaking, no costume transformation.
+ROW 2 ONLY Taki, same girl six times, left to right:
+1 idle: firm weighted stance with one hand on hip, direct slightly stern expression.
+2 prepare: knees flex, elbows draw back, chin lowered, determined eyes.
+3 action: a compact decisive forward strike/command gesture with a step, body weight visibly forward, eyes locked right.
+4 guard: broad stable stance, both forearms firmly blocking in front of body; visually distinct from strike.
+5 hit: shoulder and torso recoil, knees bend, eyes squeezed shut briefly, lips grimace.
+6 burst/counter: an assertive forceful forward counterstrike, one fist/hand thrust right, strong asymmetric body line, fierce focused expression.
+No weapons, no extra people, no labels, no text, no panel borders, no watermarks. Exactly 12 figures total. Prioritize pose and expression differences, consistent identity and clean separated silhouettes suitable for deterministic cropping into 12 game sprites.

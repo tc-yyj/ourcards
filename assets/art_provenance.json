@@ -1,0 +1,461 @@
+{
+  "status": "Generated, saved, deterministically cropped/normalized; visual sprite inspection completed. Browser integration and animation continuity still require scene verification.",
+  "tool": "built-in image_gen__imagegen; transparent_background=true",
+  "generation_source": "C:\\Users\\yeyujie\\.codex\\generated_images\\01a1b52b-ae8a-7c00-841d-4154119a3efe\\exec-5b0e1bdf-e8eb-4a26-9d40-ae8da3d1f571.png",
+  "workspace_source": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\source-sheet.png",
+  "source_size": [
+    2172,
+    724
+  ],
+  "source_alpha_range": [
+    0,
+    255
+  ],
+  "source_sha256": "a2bf098f634f2c590b89a37419dc71b49c76027f97c1188c7a7d3cc9152fdfa1",
+  "references": [
+    "D:\\modi\\08_自制游戏\\10_OurCards_联合评审_20261107\\visual\\textures\\soyo.png.webp",
+    "D:\\modi\\08_自制游戏\\10_OurCards_联合评审_20261107\\visual\\textures\\taki.png.webp"
+  ],
+  "identity_basis": {
+    "soyo": "Actual viewed source: long wavy light brown hair, blue-gray eyes, navy sailor uniform with white stripes; original costume retained.",
+    "taki": "Actual viewed source: long deep plum hair, purple eyes, beige cardigan uniform with red ribbon; original costume retained."
+  },
+  "processing": "Exact 2x6 cell crop, row rearrangement into 12-slot strip, bundled normalize_sprite_strip.py shared scale with alpha-threshold=8, bottom-center anchoring. No painted pixel edits or content invention by code.",
+  "limitations": [
+    "Discrete key poses, not full frame-by-frame animation. Motion timing and in-between transitions supplied by browser presentation layer.",
+    "Generated source has very low-alpha residual pixels outside visible silhouettes; bbox threshold=8 excludes them from bounds while preserving all alpha inside crop.",
+    "No weapons, scenery or sprite-attached particles; scene supplies impact effects separately."
+  ],
+  "assets": [
+    {
+      "character": "soyo",
+      "pose": "idle",
+      "source_cell": {
+        "column": 0,
+        "row": 0,
+        "rect": [
+          0,
+          0,
+          362,
+          362
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        80,
+        15,
+        271,
+        347
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\soyo-idle.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "23199a7b8e51c920f27f0d076ddbfe0ee24dfffe87678f78114ce541100449f7"
+    },
+    {
+      "character": "soyo",
+      "pose": "prepare",
+      "source_cell": {
+        "column": 1,
+        "row": 0,
+        "rect": [
+          362,
+          0,
+          724,
+          362
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        61,
+        18,
+        266,
+        346
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\soyo-prepare.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "d8b0df95dd8bdee5e166447842c29064c8437f5ec80b51f37f41cc5942e6e19c"
+    },
+    {
+      "character": "soyo",
+      "pose": "action",
+      "source_cell": {
+        "column": 2,
+        "row": 0,
+        "rect": [
+          724,
+          0,
+          1086,
+          362
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        48,
+        17,
+        310,
+        346
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\soyo-action.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "da873349fb2a6c1a54babb49fcd6000351232c5da3b09186280409487fbb1931"
+    },
+    {
+      "character": "soyo",
+      "pose": "guard",
+      "source_cell": {
+        "column": 3,
+        "row": 0,
+        "rect": [
+          1086,
+          0,
+          1448,
+          362
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        63,
+        18,
+        282,
+        346
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\soyo-guard.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "e4b000e43ce750268ee0ddfd8505247abd4c7f1dea488399e506ba43dbfc036b"
+    },
+    {
+      "character": "soyo",
+      "pose": "hit",
+      "source_cell": {
+        "column": 4,
+        "row": 0,
+        "rect": [
+          1448,
+          0,
+          1810,
+          362
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        62,
+        22,
+        283,
+        345
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\soyo-hit.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "0ee0a91c5129215e518cee29c86b81ea66b06f08b4e133ac1ecd279fc302b51c"
+    },
+    {
+      "character": "soyo",
+      "pose": "burst",
+      "source_cell": {
+        "column": 5,
+        "row": 0,
+        "rect": [
+          1810,
+          0,
+          2172,
+          362
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        45,
+        17,
+        312,
+        345
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\soyo-burst.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "f09d90d36cf58b9fe24ab45a025a39ce945863ff763ea3b8ea38cf4ad6086353"
+    },
+    {
+      "character": "taki",
+      "pose": "idle",
+      "source_cell": {
+        "column": 0,
+        "row": 1,
+        "rect": [
+          0,
+          362,
+          362,
+          724
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        66,
+        14,
+        265,
+        348
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\taki-idle.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "f804f194e1fc41f63d9f48f2c29d0f9b2c9cdd3995f246185cc3396ff4825fc3"
+    },
+    {
+      "character": "taki",
+      "pose": "prepare",
+      "source_cell": {
+        "column": 1,
+        "row": 1,
+        "rect": [
+          362,
+          362,
+          724,
+          724
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        43,
+        22,
+        259,
+        348
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\taki-prepare.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "cbf8870d9e2f16d9d1d39d5db33e5cf0f601c73ee407614041c1dc54a93e56c8"
+    },
+    {
+      "character": "taki",
+      "pose": "action",
+      "source_cell": {
+        "column": 2,
+        "row": 1,
+        "rect": [
+          724,
+          362,
+          1086,
+          724
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        31,
+        21,
+        311,
+        348
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\taki-action.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "c7fe1a7e5b3ce77d3ce722f818fc887273edfa103ce1134865261629f35b7181"
+    },
+    {
+      "character": "taki",
+      "pose": "guard",
+      "source_cell": {
+        "column": 3,
+        "row": 1,
+        "rect": [
+          1086,
+          362,
+          1448,
+          724
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        50,
+        21,
+        288,
+        348
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\taki-guard.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "798284968b2a79fe614088f9031b4d7f46fcc0241cae14f8b0f20210479d92f0"
+    },
+    {
+      "character": "taki",
+      "pose": "hit",
+      "source_cell": {
+        "column": 4,
+        "row": 1,
+        "rect": [
+          1448,
+          362,
+          1810,
+          724
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        56,
+        20,
+        290,
+        348
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\taki-hit.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "3c99bd5db8dcd2178a1322595c40820e226f46d089cc021ba3091f2a107576d2"
+    },
+    {
+      "character": "taki",
+      "pose": "burst",
+      "source_cell": {
+        "column": 5,
+        "row": 1,
+        "rect": [
+          1810,
+          362,
+          2172,
+          724
+        ]
+      },
+      "content_bbox_alpha_gt8": [
+        37,
+        24,
+        312,
+        348
+      ],
+      "output": "D:\\modi\\08_自制游戏\\11_OurCards_战斗样板_20261107\\assets\\characters\\taki-burst.png",
+      "output_size": [
+        512,
+        512
+      ],
+      "anchor": [
+        256,
+        512
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "sha256": "9650c18e71d8aae102ec1d221e72b2513853f8dae71c6771211d13d9c79ad819"
+    }
+  ],
+  "generation_history": [
+    {
+      "pass": 1,
+      "path": "assets/characters/source-sheet-v1.png",
+      "prompt": "assets/characters/generation-prompt.txt",
+      "operation": "Create two-character twelve-pose sheet with identity/costume references"
+    },
+    {
+      "pass": 2,
+      "path": "assets/characters/source-sheet.png",
+      "prompt": "assets/characters/cleanup-prompt.txt",
+      "operation": "Targeted transparent edge cleanup; same identity, costumes, pose grid"
+    }
+  ],
+  "validation": {
+    "visible_cells": 12,
+    "empty_cells": 0,
+    "visible_bbox_touching_cell_border": 0,
+    "output_frames": 12,
+    "shared_scale": 1.528358208955224,
+    "observed": "Distinct idle/prepare/action/guard/hit/burst silhouettes, full shoes and hair retained; discrete keys still need timing integration."
+  }
+}

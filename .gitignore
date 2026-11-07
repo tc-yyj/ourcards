@@ -1,0 +1,22 @@
+# Local acceptance recordings and screenshots; kept on disk.
+/evidence/
+
+# Dependencies, interpreter caches and local editor state.
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.gamespace/
+.vscode/
+.idea/
+
+# Machine-specific settings and temporary files.
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
