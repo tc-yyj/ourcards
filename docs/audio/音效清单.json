@@ -1,0 +1,371 @@
+{
+  "version": "SFX-v01",
+  "date": "2026-10-18",
+  "status": "供用户试听的独立候选包；未接入正式工程",
+  "normalization": "短时有效窗RMS与峰值双约束；非LUFS或主观等响验收",
+  "files": [
+    {
+      "event_id": "attack_hit_01",
+      "label": "攻击命中 A",
+      "file": "WAV/attack_hit_01.wav",
+      "duration_s": 0.308,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -12.24,
+      "rms_dbfs": -26.86,
+      "sha256": "34cd8bfcbbb78df19b71f81f16b556138d4c1880d014ccb57119ae2437206088",
+      "sources": [
+        {
+          "pack": "impact",
+          "file": "impactPunch_medium_000.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/impact-sounds"
+        }
+      ],
+      "processing": "裁短、柔化高频、淡入淡出、增益调整",
+      "trigger": "实际对敌生命伤害 > 0；与命中画面同步",
+      "priority": 2,
+      "suggested_min_interval_ms": 80,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "attack_hit_02",
+      "label": "攻击命中 B",
+      "file": "WAV/attack_hit_02.wav",
+      "duration_s": 0.323,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -11.27,
+      "rms_dbfs": -27.06,
+      "sha256": "85a54fce72fc2f3d67ae1142e809a88914744f9fec2491a4fc126ac49eac455c",
+      "sources": [
+        {
+          "pack": "impact",
+          "file": "impactPunch_medium_003.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/impact-sounds"
+        }
+      ],
+      "processing": "裁短、柔化高频、淡入淡出、增益调整",
+      "trigger": "同 attack_hit_01，交替使用减少重复感",
+      "priority": 2,
+      "suggested_min_interval_ms": 80,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "block_gain_01",
+      "label": "获得格挡",
+      "file": "WAV/block_gain_01.wav",
+      "duration_s": 0.312,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -14.0,
+      "rms_dbfs": -29.64,
+      "sha256": "567c4a1ed79f998f130dba6227b42080b9719ecc67f98976d5f69ffaf11836a8",
+      "sources": [
+        {
+          "pack": "interface",
+          "file": "glass_001.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/interface-sounds"
+        }
+      ],
+      "processing": "降调、柔化高频、裁短、淡入淡出",
+      "trigger": "格挡结算事件 total_block > 0；每次结算一声",
+      "priority": 2,
+      "suggested_min_interval_ms": 100,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "block_absorb_01",
+      "label": "格挡吸收伤害",
+      "file": "WAV/block_absorb_01.wav",
+      "duration_s": 0.272,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -10.75,
+      "rms_dbfs": -29.97,
+      "sha256": "4f2b0fe641d618fda584aadb6b59a8691f09728543cb59a1a8616a44b5e1df42",
+      "sources": [
+        {
+          "pack": "impact",
+          "file": "impactMetal_light_001.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/impact-sounds"
+        }
+      ],
+      "processing": "降调、柔化高频、裁短、淡入淡出",
+      "trigger": "本次受到攻击的实际吸收量 > 0；部分吸收可跟随受伤音",
+      "priority": 2,
+      "suggested_min_interval_ms": 90,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "heal_01",
+      "label": "治疗生效",
+      "file": "WAV/heal_01.wav",
+      "duration_s": 0.437,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -10.92,
+      "rms_dbfs": -26.85,
+      "sha256": "c283d2b8f45ab1a8748aaa8d1238f83019c26137fe9fe5cbe3a72b9fcc24373c",
+      "sources": [
+        {
+          "pack": "interface",
+          "file": "glass_001.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/interface-sounds"
+        }
+      ],
+      "processing": "三段升调组合、短尾音；CC0素材再设计",
+      "trigger": "每次治疗 effective > 0；满血或溢出部分不追加成功音",
+      "priority": 2,
+      "suggested_min_interval_ms": 180,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "energy_gain_01",
+      "label": "回能生效",
+      "file": "WAV/energy_gain_01.wav",
+      "duration_s": 0.168,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -13.91,
+      "rms_dbfs": -30.31,
+      "sha256": "7e7e0c4cb20e21c1fe694410417160031c61be8fbb46f041da40d0dcaec41612",
+      "sources": [
+        {
+          "pack": "interface",
+          "file": "glass_002.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/interface-sounds"
+        }
+      ],
+      "processing": "双短音、升调、淡入淡出",
+      "trigger": "正向回能事件 amount > 0；不能仅比较出牌前后能量净值",
+      "priority": 2,
+      "suggested_min_interval_ms": 140,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "bond_link_01",
+      "label": "羁绊连携 · 拨弦合奏",
+      "file": "WAV/bond_link_01.wav",
+      "duration_s": 0.762,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -8.08,
+      "rms_dbfs": -25.4,
+      "sha256": "6786471f868409bc11d3a3e9645998c52123789bd856233717ef665eb20c448b",
+      "sources": [
+        {
+          "author": "本线程序化合成",
+          "license": "项目自制；未使用第三方录音或旋律",
+          "method": "Karplus–Strong 拨弦物理模型，D4/A4/D5短琶音",
+          "third_party_samples": false
+        }
+      ],
+      "processing": "确定性物理建模拨弦、三声部错开；非歌声生成，非真实乐器录音",
+      "trigger": "新增羁绊激活事件；按结算标识去重，界面重绘不得重复触发",
+      "priority": 3,
+      "suggested_min_interval_ms": 350,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "ui_click_01",
+      "label": "界面点击",
+      "file": "WAV/ui_click_01.wav",
+      "duration_s": 0.112,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -16.16,
+      "rms_dbfs": -39.34,
+      "sha256": "86e1f5e498781bd4c2ac4f3bf9c52112c187174b6bb2e3d88de5dff1d0719897",
+      "sources": [
+        {
+          "pack": "interface",
+          "file": "click_001.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/interface-sounds"
+        }
+      ],
+      "processing": "裁短、降低音量、淡入淡出",
+      "trigger": "有效按钮点击；不要在悬停时连续播放",
+      "priority": 0,
+      "suggested_min_interval_ms": 60,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "card_play_01",
+      "label": "出牌纸面滑动",
+      "file": "WAV/card_play_01.wav",
+      "duration_s": 0.252,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -16.78,
+      "rms_dbfs": -37.19,
+      "sha256": "a3f115c926cde81d69c6037b6647ff974418d692db11731e7c6681cee401f84d",
+      "sources": [
+        {
+          "pack": "casino",
+          "file": "card-slide-3.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/casino-audio"
+        }
+      ],
+      "processing": "裁短、柔化高频、增益调整",
+      "trigger": "出牌被接受后、牌开始飞行时；音量低于命中",
+      "priority": 1,
+      "suggested_min_interval_ms": 70,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "card_draw_01",
+      "label": "抽牌纸面声",
+      "file": "WAV/card_draw_01.wav",
+      "duration_s": 0.232,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -15.94,
+      "rms_dbfs": -32.13,
+      "sha256": "9c4cab8ddd24cc80d1660962b3e7946bf025936c1f06cf0d4df49f6830ddc7c0",
+      "sources": [
+        {
+          "pack": "casino",
+          "file": "card-fan-1.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/casino-audio"
+        }
+      ],
+      "processing": "裁短、柔化高频、降低音量",
+      "trigger": "一次抽牌批次一声；批量抽5张不叠5声",
+      "priority": 0,
+      "suggested_min_interval_ms": 100,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "turn_end_01",
+      "label": "结束回合",
+      "file": "WAV/turn_end_01.wav",
+      "duration_s": 0.332,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -18.4,
+      "rms_dbfs": -28.41,
+      "sha256": "9958034cc68adbc7690cc876bd50b61453e461c02011b080f6ff575cf54cc91d",
+      "sources": [
+        {
+          "pack": "interface",
+          "file": "confirmation_001.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/interface-sounds"
+        }
+      ],
+      "processing": "降调、裁短、淡入淡出、降低音量",
+      "trigger": "结束回合请求被接受时一次；不能盖住敌方结算",
+      "priority": 1,
+      "suggested_min_interval_ms": 200,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "ui_error_01",
+      "label": "操作未生效",
+      "file": "WAV/ui_error_01.wav",
+      "duration_s": 0.115,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -14.72,
+      "rms_dbfs": -29.39,
+      "sha256": "b072582ba9a33dfbf261de8bc1c835b7e3b6a11cb52286aa8aa27543e1baf847",
+      "sources": [
+        {
+          "pack": "interface",
+          "file": "error_004.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/interface-sounds"
+        }
+      ],
+      "processing": "柔化高频、降低音量、淡入淡出",
+      "trigger": "无法出牌或无效目标，配合文字理由",
+      "priority": 1,
+      "suggested_min_interval_ms": 220,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "reward_01",
+      "label": "战斗奖励",
+      "file": "WAV/reward_01.wav",
+      "duration_s": 0.492,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -15.65,
+      "rms_dbfs": -26.55,
+      "sha256": "1079b29357360c2496e616dc93d98240b37293176ace0a1db5712a1cdedc0aa6",
+      "sources": [
+        {
+          "pack": "interface",
+          "file": "confirmation_004.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/interface-sounds"
+        }
+      ],
+      "processing": "裁短、柔化高频、增益调整",
+      "trigger": "胜利进入奖励阶段一次；领取回执与重绘避免重复",
+      "priority": 3,
+      "suggested_min_interval_ms": 500,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    },
+    {
+      "event_id": "player_hurt_01",
+      "label": "我方受伤",
+      "file": "WAV/player_hurt_01.wav",
+      "duration_s": 0.362,
+      "sample_rate": 48000,
+      "channels": 1,
+      "format": "WAV PCM16",
+      "peak_dbfs": -13.75,
+      "rms_dbfs": -27.64,
+      "sha256": "25499f29eac7858b187707b50b79c51b346d694e7bdab6ee7dd7777b66da53bf",
+      "sources": [
+        {
+          "pack": "impact",
+          "file": "impactPunch_heavy_002.ogg",
+          "license": "CC0-1.0",
+          "author": "Kenney",
+          "url": "https://kenney.nl/assets/impact-sounds"
+        }
+      ],
+      "processing": "降调、柔化高频、裁短",
+      "trigger": "单次实际生命伤害 > 0；全格挡不播放此音",
+      "priority": 2,
+      "suggested_min_interval_ms": 100,
+      "status": "候选；尚未接入实机；待用户试听定稿"
+    }
+  ]
+}

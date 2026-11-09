@@ -1,0 +1,5279 @@
+{
+  "source_sha256": "1f1558e403967914319f403279fa577fdecb8ef6ee79dc242efe2f5232422d9b",
+  "cards": [
+    {
+      "id": "0100101",
+      "name": "邦邦？启动！",
+      "source_description": "造成6点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 3,
+        "id": "0100101"
+      },
+      "implemented": true,
+      "notes": [
+        "2026-10-18用户确认：无色攻击不读取角色力量。"
+      ],
+      "formal_name": "试音",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 1,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 6,
+          "hits": 1,
+          "target": "enemy"
+        }
+      ],
+      "icon_key": "card_0100101",
+      "image_path": "",
+      "description": "造成6点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 9,
+          "hits": 1,
+          "target": "enemy"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 6→9，其余不变。",
+      "description_upgraded": "造成9点伤害。"
+    },
+    {
+      "id": "0100201",
+      "name": "先别急着春日影",
+      "source_description": "获得5点格挡。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 4,
+        "id": "0100201"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "稳住节奏",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 2,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 5,
+          "target": "party"
+        }
+      ],
+      "icon_key": "card_0100201",
+      "image_path": "",
+      "description": "获得5点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 8,
+          "target": "party"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 5→8，其余不变。",
+      "description_upgraded": "获得8点格挡。"
+    },
+    {
+      "id": "0100202",
+      "name": "你听我解释！",
+      "source_description": "抽2张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 5,
+        "id": "0100202"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "调音",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 3,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "draw",
+          "amount": 2
+        }
+      ],
+      "icon_key": "card_0100202",
+      "image_path": "",
+      "description": "抽2张牌。",
+      "upgrade_operations": [
+        {
+          "op": "draw",
+          "amount": 3
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 2→3，其余不变。",
+      "description_upgraded": "抽3张牌。"
+    },
+    {
+      "id": "0101201",
+      "name": "石头朋友",
+      "source_description": "施加2层看破。抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 6,
+        "id": "0101201"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "微光独白",
+      "owner_names": [
+        "高松灯"
+      ],
+      "owner_ids": [
+        "0201101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 1,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "exposed",
+          "amount": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "icon_key": "card_0101201",
+      "image_path": "",
+      "description": "施加2层看破。抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "exposed",
+          "amount": 3,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个看破效果 2→3，其余不变。",
+      "description_upgraded": "施加3层看破。抽1张牌。"
+    },
+    {
+      "id": "0101101",
+      "name": "一辈子！",
+      "source_description": "造成7点伤害。若目标有看破，额外造成3点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 7,
+        "id": "0101101"
+      },
+      "implemented": true,
+      "notes": [
+        "条件额外伤害暂合并同段基础伤害，待逐卡确认。"
+      ],
+      "formal_name": "合唱起点",
+      "owner_names": [
+        "高松灯"
+      ],
+      "owner_ids": [
+        "0201101"
+      ],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 2,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 7,
+          "hits": 1,
+          "target": "enemy",
+          "bonus": 3,
+          "condition": "target_exposed"
+        }
+      ],
+      "icon_key": "card_0101101",
+      "image_path": "",
+      "description": "造成7点伤害。若目标有看破，额外造成3点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 10,
+          "hits": 1,
+          "target": "enemy",
+          "bonus": 3,
+          "condition": "target_exposed"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 7→10，其余不变。",
+      "description_upgraded": "造成10点伤害。若目标有看破，额外造成3点伤害。"
+    },
+    {
+      "id": "0101202",
+      "name": "灯的诗集",
+      "source_description": "获得6点格挡。施加1层看破。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 8,
+        "id": "0101202"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "留在心底的话",
+      "owner_names": [
+        "高松灯"
+      ],
+      "owner_ids": [
+        "0201101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 3,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 6,
+          "target": "party"
+        },
+        {
+          "op": "exposed",
+          "amount": 1,
+          "target": "enemy"
+        }
+      ],
+      "icon_key": "card_0101202",
+      "image_path": "",
+      "description": "获得6点格挡。施加1层看破。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 9,
+          "target": "party"
+        },
+        {
+          "op": "exposed",
+          "amount": 1,
+          "target": "enemy"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 6→9，其余不变。",
+      "description_upgraded": "获得9点格挡。施加1层看破。"
+    },
+    {
+      "id": "0101102",
+      "name": "诗超绊",
+      "source_description": "造成12点伤害。目标每有1层看破，额外造成3点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 9,
+        "id": "0101102"
+      },
+      "implemented": true,
+      "notes": [
+        "条件额外伤害暂合并同段基础伤害，待逐卡确认。"
+      ],
+      "formal_name": "同一束光",
+      "owner_names": [
+        "高松灯"
+      ],
+      "owner_ids": [
+        "0201101"
+      ],
+      "type": "attack",
+      "cost": 2,
+      "pool_index": 4,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 12,
+          "hits": 1,
+          "target": "enemy",
+          "scale": "target_exposed",
+          "scale_amount": 3
+        }
+      ],
+      "icon_key": "card_0101102",
+      "image_path": "",
+      "description": "造成12点伤害。目标每有1层看破，额外造成3点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 15,
+          "hits": 1,
+          "target": "enemy",
+          "scale": "target_exposed",
+          "scale_amount": 3
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 12→15，其余不变。",
+      "description_upgraded": "造成15点伤害。目标每有1层看破，额外造成3点伤害。"
+    },
+    {
+      "id": "0102101",
+      "name": "是又怎样！",
+      "source_description": "造成4点伤害2次。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 10,
+        "id": "0102101"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "快速扫弦",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 1,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 4,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "icon_key": "card_0102101",
+      "image_path": "",
+      "description": "造成4点伤害2次。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 5,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 4→5，其余不变。",
+      "description_upgraded": "造成5点伤害2次。"
+    },
+    {
+      "id": "0102201",
+      "name": "Anon酱！",
+      "source_description": "抽1张牌。本回合下一张攻击牌伤害+2。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 11,
+        "id": "0102201"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "再来一遍！",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "skill",
+      "cost": 0,
+      "pool_index": 2,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "draw",
+          "amount": 1
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        }
+      ],
+      "icon_key": "card_0102201",
+      "image_path": "",
+      "upgrade_draw_override": 1,
+      "upgrade_flat_override": 3,
+      "description": "抽1张牌。本回合下一张攻击牌伤害+2。",
+      "upgrade_operations": [
+        {
+          "op": "draw",
+          "amount": 1
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个下次攻击加伤效果 2→3，其余不变。",
+      "description_upgraded": "抽1张牌。本回合下一张攻击牌伤害+3。"
+    },
+    {
+      "id": "0102102",
+      "name": "唐笑！",
+      "source_description": "造成3点伤害。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 12,
+        "id": "0102102"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "抢拍",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "attack",
+      "cost": 0,
+      "pool_index": 3,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 3,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0102102",
+      "image_path": "",
+      "description": "造成3点伤害。消耗。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 6,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 3→6，其余不变。",
+      "description_upgraded": "造成6点伤害。消耗。"
+    },
+    {
+      "id": "0102103",
+      "name": "千早爱音传奇",
+      "source_description": "造成12点伤害。本回合每打出过1张爱音牌，额外造成2点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 13,
+        "id": "0102103"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "闪亮独奏",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "attack",
+      "cost": 2,
+      "pool_index": 4,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 12,
+          "hits": 1,
+          "target": "enemy",
+          "scale": "turn_owner_cards",
+          "scale_amount": 2,
+          "scale_owner": "0202101"
+        }
+      ],
+      "icon_key": "card_0102103",
+      "image_path": "",
+      "description": "造成12点伤害。本回合每打出过1张爱音牌，额外造成2点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 15,
+          "hits": 1,
+          "target": "enemy",
+          "scale": "turn_owner_cards",
+          "scale_amount": 2,
+          "scale_owner": "0202101"
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 12→15，其余不变。",
+      "description_upgraded": "造成15点伤害。本回合每打出过1张爱音牌，额外造成2点伤害。"
+    },
+    {
+      "id": "0103201",
+      "name": "我什么都愿意做",
+      "source_description": "获得2点能量。回复2点生命。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 14,
+        "id": "0103201"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "节奏补给",
+      "owner_names": [
+        "长崎素世"
+      ],
+      "owner_ids": [
+        "0203101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 1,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "energy",
+          "amount": 2
+        },
+        {
+          "op": "heal",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0103201",
+      "image_path": "",
+      "description": "获得2点能量。回复2点生命。消耗。",
+      "upgrade_operations": [
+        {
+          "op": "energy",
+          "amount": 3
+        },
+        {
+          "op": "heal",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个能量效果 2→3，其余不变。",
+      "description_upgraded": "获得3点能量。回复2点生命。消耗。"
+    },
+    {
+      "id": "0103202",
+      "name": "素食主义",
+      "source_description": "获得7点格挡。抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 15,
+        "id": "0103202"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "和声护持",
+      "owner_names": [
+        "长崎素世"
+      ],
+      "owner_ids": [
+        "0203101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 2,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 7,
+          "target": "party"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "icon_key": "card_0103202",
+      "image_path": "",
+      "description": "获得7点格挡。抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 10,
+          "target": "party"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 7→10，其余不变。",
+      "description_upgraded": "获得10点格挡。抽1张牌。"
+    },
+    {
+      "id": "0103203",
+      "name": "重组CRYCHIC",
+      "source_description": "弃1张牌，抽2张牌。回复3点生命。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 16,
+        "id": "0103203"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "温柔整理",
+      "owner_names": [
+        "长崎素世"
+      ],
+      "owner_ids": [
+        "0203101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 3,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        },
+        {
+          "op": "draw",
+          "amount": 2
+        },
+        {
+          "op": "heal",
+          "amount": 3,
+          "target": "party"
+        }
+      ],
+      "icon_key": "card_0103203",
+      "image_path": "",
+      "description": "弃1张牌，抽2张牌。回复3点生命。",
+      "upgrade_operations": [
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        },
+        {
+          "op": "draw",
+          "amount": 3
+        },
+        {
+          "op": "heal",
+          "amount": 3,
+          "target": "party"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 2→3，其余不变。",
+      "description_upgraded": "弃1张牌，抽3张牌。回复3点生命。"
+    },
+    {
+      "id": "0103301",
+      "name": "惊世一跪",
+      "source_description": "本场战斗中，每回合首次触发羁绊时，额外获得3点格挡。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 17,
+        "id": "0103301"
+      },
+      "implemented": true,
+      "notes": [
+        "原型规则：能力牌打出后进入独立生效区，本场不再洗回；不等于永久删牌或消耗。"
+      ],
+      "formal_name": "低音支点",
+      "owner_names": [
+        "长崎素世"
+      ],
+      "owner_ids": [
+        "0203101"
+      ],
+      "type": "power",
+      "cost": 1,
+      "pool_index": 4,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "bond",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "block",
+              "amount": 3,
+              "target": "party"
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "icon_key": "card_0103301",
+      "image_path": "",
+      "description": "本场战斗中，每回合首次触发羁绊时，额外获得3点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "bond",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "block",
+              "amount": 6,
+              "target": "party"
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 3→6，其余不变。",
+      "description_upgraded": "本场战斗中，每回合首次触发羁绊时，额外获得6点格挡。"
+    },
+    {
+      "id": "0104101",
+      "name": "有趣的女人",
+      "source_description": "造成6点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 18,
+        "id": "0104101"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "即兴抓拍",
+      "owner_names": [
+        "要乐奈"
+      ],
+      "owner_ids": [
+        "0204101"
+      ],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 1,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 6,
+          "hits": 1,
+          "target": "enemy"
+        }
+      ],
+      "icon_key": "card_0104101",
+      "image_path": "",
+      "description": "造成6点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 9,
+          "hits": 1,
+          "target": "enemy"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 6→9，其余不变。",
+      "description_upgraded": "造成9点伤害。"
+    },
+    {
+      "id": "0104102",
+      "name": "野猫乱入",
+      "source_description": "造成4点伤害2次。白猫只协同1次。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 19,
+        "id": "0104102"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "随性独奏",
+      "owner_names": [
+        "要乐奈"
+      ],
+      "owner_ids": [
+        "0204101"
+      ],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 2,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 4,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "icon_key": "card_0104102",
+      "image_path": "",
+      "description": "造成4点伤害2次。白猫只协同1次。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 5,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 4→5，其余不变。",
+      "description_upgraded": "造成5点伤害2次。白猫只协同1次。"
+    },
+    {
+      "id": "0104201",
+      "name": "抹茶芭菲！",
+      "source_description": "白猫下次协同攻击伤害+4。抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 20,
+        "id": "0104201"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "投喂时间",
+      "owner_names": [
+        "要乐奈"
+      ],
+      "owner_ids": [
+        "0204101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 3,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "cat_bonus",
+          "amount": 4,
+          "duration": "next_cat_attack"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "icon_key": "card_0104201",
+      "image_path": "",
+      "description": "白猫下次协同攻击伤害+4。抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "cat_bonus",
+          "amount": 4,
+          "duration": "next_cat_attack"
+        },
+        {
+          "op": "draw",
+          "amount": 2
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 1→2，其余不变。",
+      "description_upgraded": "白猫下次协同攻击伤害+4。抽2张牌。"
+    },
+    {
+      "id": "0104301",
+      "name": "无聊的女人",
+      "source_description": "本场战斗中，回合结束时白猫造成2点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 21,
+        "id": "0104301"
+      },
+      "implemented": true,
+      "notes": [
+        "原型规则：能力牌打出后进入独立生效区，本场不再洗回；不等于永久删牌或消耗。"
+      ],
+      "formal_name": "自由尾奏",
+      "owner_names": [
+        "要乐奈"
+      ],
+      "owner_ids": [
+        "0204101"
+      ],
+      "type": "power",
+      "cost": 2,
+      "pool_index": 4,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "player_turn_end",
+          "limit": "every",
+          "operations": [
+            {
+              "op": "cat_attack",
+              "amount": 2,
+              "target": "enemy",
+              "fixed": true
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "icon_key": "card_0104301",
+      "image_path": "",
+      "description": "本场战斗中，回合结束时白猫造成2点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "player_turn_end",
+          "limit": "every",
+          "operations": [
+            {
+              "op": "cat_attack",
+              "amount": 2,
+              "target": "enemy",
+              "fixed": true
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 2→1，效果不变。",
+      "description_upgraded": "本场战斗中，回合结束时白猫造成2点伤害。\n升级：费用2→1。"
+    },
+    {
+      "id": "0105201",
+      "name": "竟敢无视灯！",
+      "source_description": "获得8点格挡。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 22,
+        "id": "0105201"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "踏稳鼓点",
+      "owner_names": [
+        "椎名立希"
+      ],
+      "owner_ids": [
+        "0205101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 1,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 8,
+          "target": "party"
+        }
+      ],
+      "icon_key": "card_0105201",
+      "image_path": "",
+      "description": "获得8点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 11,
+          "target": "party"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 8→11，其余不变。",
+      "description_upgraded": "获得11点格挡。"
+    },
+    {
+      "id": "0105202",
+      "name": "蛤？！",
+      "source_description": "获得5点格挡。本回合反击伤害+4。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 23,
+        "id": "0105202"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "反击姿态",
+      "owner_names": [
+        "椎名立希"
+      ],
+      "owner_ids": [
+        "0205101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 2,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 5,
+          "target": "party"
+        },
+        {
+          "op": "counter_damage",
+          "amount": 4,
+          "duration": "round"
+        }
+      ],
+      "icon_key": "card_0105202",
+      "image_path": "",
+      "description": "获得5点格挡。本回合反击伤害+4。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 8,
+          "target": "party"
+        },
+        {
+          "op": "counter_damage",
+          "amount": 4,
+          "duration": "round"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 5→8，其余不变。",
+      "description_upgraded": "获得8点格挡。本回合反击伤害+4。"
+    },
+    {
+      "id": "0105101",
+      "name": "喜怒哀怒",
+      "source_description": "造成等同于当前格挡的伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 24,
+        "id": "0105101"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "重拍回敬",
+      "owner_names": [
+        "椎名立希"
+      ],
+      "owner_ids": [
+        "0205101"
+      ],
+      "type": "attack",
+      "cost": 2,
+      "pool_index": 3,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 0,
+          "hits": 1,
+          "target": "enemy",
+          "value_from": "block"
+        }
+      ],
+      "icon_key": "card_0105101",
+      "image_path": "",
+      "description": "造成等同于当前格挡的伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 3,
+          "hits": 1,
+          "target": "enemy",
+          "value_from": "block"
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 0→3，其余不变。",
+      "description_upgraded": "造成等同于当前格挡+3的伤害。"
+    },
+    {
+      "id": "0105203",
+      "name": "不准碰灯！",
+      "source_description": "获得6点格挡。本回合下一次受攻击后，反击6点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 25,
+        "id": "0105203"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "不许乱来",
+      "owner_names": [
+        "椎名立希"
+      ],
+      "owner_ids": [
+        "0205101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 4,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 6,
+          "target": "party"
+        },
+        {
+          "op": "counter",
+          "amount": 1,
+          "damage": 6,
+          "duration": "round"
+        }
+      ],
+      "icon_key": "card_0105203",
+      "image_path": "",
+      "description": "获得6点格挡。本回合下一次受攻击后，反击6点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 9,
+          "target": "party"
+        },
+        {
+          "op": "counter",
+          "amount": 1,
+          "damage": 6,
+          "duration": "round"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 6→9，其余不变。",
+      "description_upgraded": "获得9点格挡。本回合下一次受攻击后，反击6点伤害。"
+    },
+    {
+      "id": "0102199",
+      "name": "哈！",
+      "source_description": "造成1点基础伤害，享受爱音自身力量；不受增伤、看破影响。中断连携。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 29,
+        "id": "0102199"
+      },
+      "implemented": true,
+      "notes": [
+        "2026-10-18用户新确认覆盖源描述：哈！吃爱音自身力量；保留原表原文便于追溯。"
+      ],
+      "formal_name": "应声打击",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "attack",
+      "cost": 0,
+      "pool_index": 0,
+      "min_stage": 2,
+      "generated": true,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 1,
+          "hits": 1,
+          "target": "enemy",
+          "exclude_amp": true,
+          "exclude_exposed": true
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0102199",
+      "image_path": "",
+      "break_chain": true,
+      "no_link": true,
+      "no_relic_attack": true,
+      "description": "造成1点基础伤害，享受爱音力量；不受增伤、看破影响。消耗。中断连携。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 1,
+          "hits": 1,
+          "target": "enemy",
+          "exclude_amp": true,
+          "exclude_exposed": true
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "description_upgraded": "造成1点基础伤害，享受爱音力量；不受增伤、看破影响。消耗。中断连携。",
+      "upgrade_notes": "战斗衍生牌不作为休整升级候选。"
+    },
+    {
+      "id": "0100203",
+      "name": "春日影警报",
+      "source_description": "获得7点格挡。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 30,
+        "id": "0100203"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "临时格挡",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 4,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 7,
+          "target": "party"
+        }
+      ],
+      "icon_key": "card_0100203",
+      "image_path": "",
+      "description": "获得7点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 10,
+          "target": "party"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 7→10，其余不变。",
+      "description_upgraded": "获得10点格挡。"
+    },
+    {
+      "id": "0100301",
+      "name": "一辈子警察",
+      "source_description": "本场战斗中，每回合首次触发羁绊时，额外获得2点格挡。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 31,
+        "id": "0100301"
+      },
+      "implemented": true,
+      "notes": [
+        "原型规则：能力牌打出后进入独立生效区，本场不再洗回；不等于永久删牌或消耗。"
+      ],
+      "formal_name": "羁绊守护",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "power",
+      "cost": 2,
+      "pool_index": 5,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "bond",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "block",
+              "amount": 2,
+              "target": "party"
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "icon_key": "card_0100301",
+      "image_path": "",
+      "description": "本场战斗中，每回合首次触发羁绊时，额外获得2点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "bond",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "block",
+              "amount": 5,
+              "target": "party"
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 2→5，其余不变。",
+      "description_upgraded": "本场战斗中，每回合首次触发羁绊时，额外获得5点格挡。"
+    },
+    {
+      "id": "0100204",
+      "name": "还在GO",
+      "source_description": "抽1张牌，然后弃1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 32,
+        "id": "0100204"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "整理手牌",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 0,
+      "pool_index": 6,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "draw",
+          "amount": 1
+        },
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        }
+      ],
+      "icon_key": "card_0100204",
+      "image_path": "",
+      "description": "抽1张牌，然后弃1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "draw",
+          "amount": 2
+        },
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 1→2，其余不变。",
+      "description_upgraded": "抽2张牌，然后弃1张牌。"
+    },
+    {
+      "id": "0100102",
+      "name": "睦头人",
+      "source_description": "造成5点伤害。获得3点格挡。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 33,
+        "id": "0100102"
+      },
+      "implemented": true,
+      "notes": [
+        "2026-10-18用户确认：无色攻击不读取角色力量。"
+      ],
+      "formal_name": "沉默对峙",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 7,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 5,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        }
+      ],
+      "icon_key": "card_0100102",
+      "image_path": "",
+      "description": "造成5点伤害。获得3点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 8,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 5→8，其余不变。",
+      "description_upgraded": "造成8点伤害。获得3点格挡。"
+    },
+    {
+      "id": "0100205",
+      "name": "小黄瓜",
+      "source_description": "回复2点生命。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 34,
+        "id": "0100205"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "应急补给",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 0,
+      "pool_index": 8,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "heal",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0100205",
+      "image_path": "",
+      "description": "回复2点生命。消耗。",
+      "upgrade_operations": [
+        {
+          "op": "heal",
+          "amount": 5,
+          "target": "party"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个回复效果 2→5，其余不变。",
+      "description_upgraded": "回复5点生命。消耗。"
+    },
+    {
+      "id": "0100206",
+      "name": "客服小祥",
+      "source_description": "抽2张牌，然后弃1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 35,
+        "id": "0100206"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "牌序整理",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 9,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "draw",
+          "amount": 2
+        },
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        }
+      ],
+      "icon_key": "card_0100206",
+      "image_path": "",
+      "description": "抽2张牌，然后弃1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "draw",
+          "amount": 3
+        },
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 2→3，其余不变。",
+      "description_upgraded": "抽3张牌，然后弃1张牌。"
+    },
+    {
+      "id": "0100103",
+      "name": "满脑子都是自己呢",
+      "source_description": "造成7点伤害。本回合打出过角色牌时，额外造成2点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 36,
+        "id": "0100103"
+      },
+      "implemented": true,
+      "notes": [
+        "2026-10-18用户确认：无色攻击不读取角色力量。",
+        "条件额外伤害暂合并同段基础伤害，待逐卡确认。"
+      ],
+      "formal_name": "自省打击",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 10,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 7,
+          "hits": 1,
+          "target": "enemy",
+          "bonus": 2,
+          "condition": "turn_role_card_played"
+        }
+      ],
+      "icon_key": "card_0100103",
+      "image_path": "",
+      "description": "造成7点伤害。本回合打出过角色牌时，额外造成2点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 10,
+          "hits": 1,
+          "target": "enemy",
+          "bonus": 2,
+          "condition": "turn_role_card_played"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 7→10，其余不变。",
+      "description_upgraded": "造成10点伤害。本回合打出过角色牌时，额外造成2点伤害。"
+    },
+    {
+      "id": "0100104",
+      "name": "飞鸟山之战",
+      "source_description": "造成11点伤害。获得3点格挡。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 37,
+        "id": "0100104"
+      },
+      "implemented": true,
+      "notes": [
+        "2026-10-18用户确认：无色攻击不读取角色力量。"
+      ],
+      "formal_name": "强势反扑",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "attack",
+      "cost": 2,
+      "pool_index": 11,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 11,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        }
+      ],
+      "icon_key": "card_0100104",
+      "image_path": "",
+      "description": "造成11点伤害。获得3点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 14,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 11→14，其余不变。",
+      "description_upgraded": "造成14点伤害。获得3点格挡。"
+    },
+    {
+      "id": "0100207",
+      "name": "迷子集合",
+      "source_description": "抽1张牌。本回合下一张角色牌费用减少1。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 38,
+        "id": "0100207"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "队伍集结",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 12,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "draw",
+          "amount": 1
+        },
+        {
+          "op": "cost_reduction",
+          "amount": 1,
+          "filter": "role",
+          "duration": "turn",
+          "uses": 1
+        }
+      ],
+      "icon_key": "card_0100207",
+      "image_path": "",
+      "description": "抽1张牌。本回合下一张角色牌费用减少1。",
+      "upgrade_operations": [
+        {
+          "op": "draw",
+          "amount": 2
+        },
+        {
+          "op": "cost_reduction",
+          "amount": 1,
+          "filter": "role",
+          "duration": "turn",
+          "uses": 1
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 1→2，其余不变。",
+      "description_upgraded": "抽2张牌。本回合下一张角色牌费用减少1。"
+    },
+    {
+      "id": "0100208",
+      "name": "全都是借口",
+      "source_description": "获得5点格挡。下回合开始时获得3点格挡。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 39,
+        "id": "0100208"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "延迟防守",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 13,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 5,
+          "target": "party"
+        },
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party",
+          "when": "next_turn_start"
+        }
+      ],
+      "icon_key": "card_0100208",
+      "image_path": "",
+      "description": "获得5点格挡。下回合开始时获得3点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 8,
+          "target": "party"
+        },
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party",
+          "when": "next_turn_start"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 5→8，其余不变。",
+      "description_upgraded": "获得8点格挡。下回合开始时获得3点格挡。"
+    },
+    {
+      "id": "0100209",
+      "name": "不认识的人",
+      "source_description": "获得3点格挡。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 40,
+        "id": "0100209"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "回避",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 0,
+      "pool_index": 14,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0100209",
+      "image_path": "",
+      "description": "获得3点格挡。消耗。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 6,
+          "target": "party"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 3→6，其余不变。",
+      "description_upgraded": "获得6点格挡。消耗。"
+    },
+    {
+      "id": "0100302",
+      "name": "春日影再演",
+      "source_description": "本场战斗中，每回合首次攻击伤害+2。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 41,
+        "id": "0100302"
+      },
+      "implemented": true,
+      "notes": [
+        "原型规则：能力牌打出后进入独立生效区，本场不再洗回；不等于永久删牌或消耗。"
+      ],
+      "formal_name": "重复演奏",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "power",
+      "cost": 2,
+      "pool_index": 15,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "before_attack",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "flat_current",
+              "amount": 2
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "icon_key": "card_0100302",
+      "image_path": "",
+      "description": "本场战斗中，每回合首次攻击伤害+2。",
+      "upgrade_operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "before_attack",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "flat_current",
+              "amount": 2
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 2→1，效果不变。",
+      "description_upgraded": "本场战斗中，每回合首次攻击伤害+2。\n升级：费用2→1。"
+    },
+    {
+      "id": "0100210",
+      "name": "企鹅跳舞",
+      "source_description": "抽2张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 42,
+        "id": "0100210"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "即兴抽牌",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 16,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "draw",
+          "amount": 2
+        }
+      ],
+      "icon_key": "card_0100210",
+      "image_path": "",
+      "description": "抽2张牌。",
+      "upgrade_operations": [
+        {
+          "op": "draw",
+          "amount": 3
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 2→3，其余不变。",
+      "description_upgraded": "抽3张牌。"
+    },
+    {
+      "id": "0100211",
+      "name": "名言切片",
+      "source_description": "抽1张牌。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 43,
+        "id": "0100211"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "摘录",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 0,
+      "pool_index": 17,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "draw",
+          "amount": 1
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0100211",
+      "image_path": "",
+      "description": "抽1张牌。消耗。",
+      "upgrade_operations": [
+        {
+          "op": "draw",
+          "amount": 2
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 1→2，其余不变。",
+      "description_upgraded": "抽2张牌。消耗。"
+    },
+    {
+      "id": "0100105",
+      "name": "观众都笑了",
+      "source_description": "造成6点伤害。抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 44,
+        "id": "0100105"
+      },
+      "implemented": true,
+      "notes": [
+        "2026-10-18用户确认：无色攻击不读取角色力量。"
+      ],
+      "formal_name": "破绽打击",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 18,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 6,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "icon_key": "card_0100105",
+      "image_path": "",
+      "description": "造成6点伤害。抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 9,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 6→9，其余不变。",
+      "description_upgraded": "造成9点伤害。抽1张牌。"
+    },
+    {
+      "id": "0100212",
+      "name": "啊？",
+      "source_description": "敌人下一次攻击伤害减少3。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 45,
+        "id": "0100212"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "打断",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 19,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "weaken",
+          "amount": 3,
+          "target": "enemy",
+          "duration": "next_enemy_attack",
+          "uses": 1
+        }
+      ],
+      "icon_key": "card_0100212",
+      "image_path": "",
+      "description": "敌人下一次攻击伤害减少3。",
+      "upgrade_operations": [
+        {
+          "op": "weaken",
+          "amount": 3,
+          "target": "enemy",
+          "duration": "next_enemy_attack",
+          "uses": 1
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "敌人下一次攻击伤害减少3。\n升级：费用1→0。"
+    },
+    {
+      "id": "0100213",
+      "name": "下次一定一辈子",
+      "source_description": "获得8点格挡。回复3点生命。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 46,
+        "id": "0100213"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "长期约定",
+      "owner_names": [],
+      "owner_ids": [],
+      "type": "skill",
+      "cost": 2,
+      "pool_index": 20,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 8,
+          "target": "party"
+        },
+        {
+          "op": "heal",
+          "amount": 3,
+          "target": "party"
+        }
+      ],
+      "icon_key": "card_0100213",
+      "image_path": "",
+      "description": "获得8点格挡。回复3点生命。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 11,
+          "target": "party"
+        },
+        {
+          "op": "heal",
+          "amount": 3,
+          "target": "party"
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 8→11，其余不变。",
+      "description_upgraded": "获得11点格挡。回复3点生命。"
+    },
+    {
+      "id": "0101203",
+      "name": "那只是一块普通的石头",
+      "source_description": "获得7点格挡。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 47,
+        "id": "0101203"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "石头防护",
+      "owner_names": [
+        "高松灯"
+      ],
+      "owner_ids": [
+        "0201101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 5,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 7,
+          "target": "party"
+        }
+      ],
+      "icon_key": "card_0101203",
+      "image_path": "",
+      "description": "获得7点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 10,
+          "target": "party"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 7→10，其余不变。",
+      "description_upgraded": "获得10点格挡。"
+    },
+    {
+      "id": "0101204",
+      "name": "凑企鹅",
+      "source_description": "施加1层看破。抽1张牌。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 48,
+        "id": "0101204"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "企鹅观察",
+      "owner_names": [
+        "高松灯"
+      ],
+      "owner_ids": [
+        "0201101"
+      ],
+      "type": "skill",
+      "cost": 0,
+      "pool_index": 6,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "exposed",
+          "amount": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0101204",
+      "image_path": "",
+      "description": "施加1层看破。抽1张牌。消耗。",
+      "upgrade_operations": [
+        {
+          "op": "exposed",
+          "amount": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个看破效果 1→2，其余不变。",
+      "description_upgraded": "施加2层看破。抽1张牌。消耗。"
+    },
+    {
+      "id": "0101205",
+      "name": "诗集第一页",
+      "source_description": "抽2张牌，然后弃1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 49,
+        "id": "0101205"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "抒写灵感",
+      "owner_names": [
+        "高松灯"
+      ],
+      "owner_ids": [
+        "0201101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 7,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "draw",
+          "amount": 2
+        },
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        }
+      ],
+      "icon_key": "card_0101205",
+      "image_path": "",
+      "description": "抽2张牌，然后弃1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "draw",
+          "amount": 3
+        },
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 2→3，其余不变。",
+      "description_upgraded": "抽3张牌，然后弃1张牌。"
+    },
+    {
+      "id": "0101301",
+      "name": "我想成为人类",
+      "source_description": "本场战斗中，每回合首次触发羁绊时，给随机敌人施加1层看破。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 50,
+        "id": "0101301"
+      },
+      "implemented": true,
+      "notes": [
+        "原型规则：能力牌打出后进入独立生效区，本场不再洗回；不等于永久删牌或消耗。"
+      ],
+      "formal_name": "共同心声",
+      "owner_names": [
+        "高松灯"
+      ],
+      "owner_ids": [
+        "0201101"
+      ],
+      "type": "power",
+      "cost": 2,
+      "pool_index": 8,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "bond",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "exposed",
+              "amount": 1,
+              "target": "enemy",
+              "selection": "random"
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "icon_key": "card_0101301",
+      "image_path": "",
+      "description": "本场战斗中，每回合首次触发羁绊时，给随机敌人施加1层看破。",
+      "upgrade_operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "bond",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "exposed",
+              "amount": 2,
+              "target": "enemy",
+              "selection": "random"
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个看破效果 1→2，其余不变。",
+      "description_upgraded": "本场战斗中，每回合首次触发羁绊时，给随机敌人施加2层看破。"
+    },
+    {
+      "id": "0101103",
+      "name": "我会唱出来",
+      "source_description": "造成5点伤害。若目标有看破，额外造成4点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 51,
+        "id": "0101103"
+      },
+      "implemented": true,
+      "notes": [
+        "条件额外伤害暂合并同段基础伤害，待逐卡确认。"
+      ],
+      "formal_name": "直抒胸臆",
+      "owner_names": [
+        "高松灯"
+      ],
+      "owner_ids": [
+        "0201101"
+      ],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 9,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 5,
+          "hits": 1,
+          "target": "enemy",
+          "bonus": 4,
+          "condition": "target_exposed"
+        }
+      ],
+      "icon_key": "card_0101103",
+      "image_path": "",
+      "description": "造成5点伤害。若目标有看破，额外造成4点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 8,
+          "hits": 1,
+          "target": "enemy",
+          "bonus": 4,
+          "condition": "target_exposed"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 5→8，其余不变。",
+      "description_upgraded": "造成8点伤害。若目标有看破，额外造成4点伤害。"
+    },
+    {
+      "id": "0101104",
+      "name": "一辈子组乐队",
+      "source_description": "造成17点伤害。本回合每触发过1次羁绊，额外造成3点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 52,
+        "id": "0101104"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "永久誓言",
+      "owner_names": [
+        "高松灯"
+      ],
+      "owner_ids": [
+        "0201101"
+      ],
+      "type": "attack",
+      "cost": 3,
+      "pool_index": 10,
+      "min_stage": 2,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 17,
+          "hits": 1,
+          "target": "enemy",
+          "scale": "turn_bonds",
+          "scale_amount": 3
+        }
+      ],
+      "icon_key": "card_0101104",
+      "image_path": "",
+      "description": "造成17点伤害。本回合每触发过1次羁绊，额外造成3点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 20,
+          "hits": 1,
+          "target": "enemy",
+          "scale": "turn_bonds",
+          "scale_amount": 3
+        }
+      ],
+      "cost_upgraded": 3,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 17→20，其余不变。",
+      "description_upgraded": "造成20点伤害。本回合每触发过1次羁绊，额外造成3点伤害。"
+    },
+    {
+      "id": "0102202",
+      "name": "伦敦归来",
+      "source_description": "抽2张牌，然后弃1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 53,
+        "id": "0102202"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "回归节拍",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 5,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "draw",
+          "amount": 2
+        },
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        }
+      ],
+      "icon_key": "card_0102202",
+      "image_path": "",
+      "description": "抽2张牌，然后弃1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "draw",
+          "amount": 3
+        },
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 2→3，其余不变。",
+      "description_upgraded": "抽3张牌，然后弃1张牌。"
+    },
+    {
+      "id": "0102203",
+      "name": "主唱是我？",
+      "source_description": "本回合下一张爱音攻击牌伤害+3。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 54,
+        "id": "0102203"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "抢占舞台",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "skill",
+      "cost": 0,
+      "pool_index": 6,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn",
+          "owner_id": "0202101"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0102203",
+      "image_path": "",
+      "description": "本回合下一张爱音攻击牌伤害+3。消耗。",
+      "upgrade_operations": [
+        {
+          "op": "flat",
+          "amount": 5,
+          "duration": "turn",
+          "owner_id": "0202101"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个下次攻击加伤效果 3→5，其余不变。",
+      "description_upgraded": "本回合下一张爱音攻击牌伤害+5。消耗。"
+    },
+    {
+      "id": "0102204",
+      "name": "爱音贴纸",
+      "source_description": "获得5点格挡。抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 55,
+        "id": "0102204"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "贴纸计划",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 7,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 5,
+          "target": "party"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "icon_key": "card_0102204",
+      "image_path": "",
+      "description": "获得5点格挡。抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 8,
+          "target": "party"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 5→8，其余不变。",
+      "description_upgraded": "获得8点格挡。抽1张牌。"
+    },
+    {
+      "id": "0102104",
+      "name": "对哈五分钟",
+      "source_description": "造成3点伤害2次。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 56,
+        "id": "0102104"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "应声交锋",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 8,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 3,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "icon_key": "card_0102104",
+      "image_path": "",
+      "description": "造成3点伤害2次。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 4,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 3→4，其余不变。",
+      "description_upgraded": "造成4点伤害2次。"
+    },
+    {
+      "id": "0102105",
+      "name": "粉毛向前冲",
+      "source_description": "造成7点伤害。抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 57,
+        "id": "0102105"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "轻快突进",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 9,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 7,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "icon_key": "card_0102105",
+      "image_path": "",
+      "description": "造成7点伤害。抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 10,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 7→10，其余不变。",
+      "description_upgraded": "造成10点伤害。抽1张牌。"
+    },
+    {
+      "id": "0102106",
+      "name": "TGW集团",
+      "source_description": "造成16点伤害。本回合每打出过1张爱音牌，额外造成2点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 58,
+        "id": "0102106"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "连携爆发",
+      "owner_names": [
+        "千早爱音"
+      ],
+      "owner_ids": [
+        "0202101"
+      ],
+      "type": "attack",
+      "cost": 3,
+      "pool_index": 10,
+      "min_stage": 2,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 16,
+          "hits": 1,
+          "target": "enemy",
+          "scale": "turn_owner_cards",
+          "scale_amount": 2,
+          "scale_owner": "0202101"
+        }
+      ],
+      "icon_key": "card_0102106",
+      "image_path": "",
+      "description": "造成16点伤害。本回合每打出过1张爱音牌，额外造成2点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 19,
+          "hits": 1,
+          "target": "enemy",
+          "scale": "turn_owner_cards",
+          "scale_amount": 2,
+          "scale_owner": "0202101"
+        }
+      ],
+      "cost_upgraded": 3,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 16→19，其余不变。",
+      "description_upgraded": "造成19点伤害。本回合每打出过1张爱音牌，额外造成2点伤害。"
+    },
+    {
+      "id": "0103101",
+      "name": "为什么要演奏春日影！",
+      "source_description": "造成7点伤害。若目标有看破，额外造成3点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 59,
+        "id": "0103101"
+      },
+      "implemented": true,
+      "notes": [
+        "条件额外伤害暂合并同段基础伤害，待逐卡确认。"
+      ],
+      "formal_name": "情绪爆发",
+      "owner_names": [
+        "长崎素世"
+      ],
+      "owner_ids": [
+        "0203101"
+      ],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 5,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 7,
+          "hits": 1,
+          "target": "enemy",
+          "bonus": 3,
+          "condition": "target_exposed"
+        }
+      ],
+      "icon_key": "card_0103101",
+      "image_path": "",
+      "description": "造成7点伤害。若目标有看破，额外造成3点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 10,
+          "hits": 1,
+          "target": "enemy",
+          "bonus": 3,
+          "condition": "target_exposed"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 7→10，其余不变。",
+      "description_upgraded": "造成10点伤害。若目标有看破，额外造成3点伤害。"
+    },
+    {
+      "id": "0103204",
+      "name": "飞鸟山会谈",
+      "source_description": "回复4点生命。抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 60,
+        "id": "0103204"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "暂时和解",
+      "owner_names": [
+        "长崎素世"
+      ],
+      "owner_ids": [
+        "0203101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 6,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "heal",
+          "amount": 4,
+          "target": "party"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "icon_key": "card_0103204",
+      "image_path": "",
+      "description": "回复4点生命。抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "heal",
+          "amount": 7,
+          "target": "party"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个回复效果 4→7，其余不变。",
+      "description_upgraded": "回复7点生命。抽1张牌。"
+    },
+    {
+      "id": "0103102",
+      "name": "你这个人满脑子都是自己呢",
+      "source_description": "造成8点伤害。若本回合已回复生命，额外造成4点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 61,
+        "id": "0103102"
+      },
+      "implemented": true,
+      "notes": [
+        "条件额外伤害暂合并同段基础伤害，待逐卡确认。"
+      ],
+      "formal_name": "戳破借口",
+      "owner_names": [
+        "长崎素世"
+      ],
+      "owner_ids": [
+        "0203101"
+      ],
+      "type": "attack",
+      "cost": 2,
+      "pool_index": 7,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 8,
+          "hits": 1,
+          "target": "enemy",
+          "bonus": 4,
+          "condition": "turn_healed"
+        }
+      ],
+      "icon_key": "card_0103102",
+      "image_path": "",
+      "description": "造成8点伤害。若本回合已回复生命，额外造成4点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 11,
+          "hits": 1,
+          "target": "enemy",
+          "bonus": 4,
+          "condition": "turn_healed"
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 8→11，其余不变。",
+      "description_upgraded": "造成11点伤害。若本回合已回复生命，额外造成4点伤害。"
+    },
+    {
+      "id": "0103302",
+      "name": "爽世变不爽世",
+      "source_description": "本场战斗中，每回合首次失去生命后，下回合额外获得1点能量。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 62,
+        "id": "0103302"
+      },
+      "implemented": true,
+      "notes": [
+        "原型规则：能力牌打出后进入独立生效区，本场不再洗回；不等于永久删牌或消耗。"
+      ],
+      "formal_name": "逆转立场",
+      "owner_names": [
+        "长崎素世"
+      ],
+      "owner_ids": [
+        "0203101"
+      ],
+      "type": "power",
+      "cost": 2,
+      "pool_index": 8,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "hp_lost",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "energy",
+              "amount": 1,
+              "when": "next_turn_start"
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "icon_key": "card_0103302",
+      "image_path": "",
+      "description": "本场战斗中，每回合首次失去生命后，下回合额外获得1点能量。",
+      "upgrade_operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "hp_lost",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "energy",
+              "amount": 2,
+              "when": "next_turn_start"
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个能量效果 1→2，其余不变。",
+      "description_upgraded": "本场战斗中，每回合首次失去生命后，下回合额外获得2点能量。"
+    },
+    {
+      "id": "0103205",
+      "name": "拜托了，我什么都愿意",
+      "source_description": "弃1张牌。获得1点能量，回复2点生命。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 63,
+        "id": "0103205"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "恳求援手",
+      "owner_names": [
+        "长崎素世"
+      ],
+      "owner_ids": [
+        "0203101"
+      ],
+      "type": "skill",
+      "cost": 0,
+      "pool_index": 9,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        },
+        {
+          "op": "energy",
+          "amount": 1
+        },
+        {
+          "op": "heal",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0103205",
+      "image_path": "",
+      "description": "弃1张牌。获得1点能量，回复2点生命。消耗。",
+      "upgrade_operations": [
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        },
+        {
+          "op": "energy",
+          "amount": 2
+        },
+        {
+          "op": "heal",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个能量效果 1→2，其余不变。",
+      "description_upgraded": "弃1张牌。获得2点能量，回复2点生命。消耗。"
+    },
+    {
+      "id": "0103206",
+      "name": "素颜",
+      "source_description": "弃1张牌，抽3张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 64,
+        "id": "0103206"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "卸下伪装",
+      "owner_names": [
+        "长崎素世"
+      ],
+      "owner_ids": [
+        "0203101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 10,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        },
+        {
+          "op": "draw",
+          "amount": 3
+        }
+      ],
+      "icon_key": "card_0103206",
+      "image_path": "",
+      "description": "弃1张牌，抽3张牌。",
+      "upgrade_operations": [
+        {
+          "op": "discard",
+          "amount": 1,
+          "selection": "chosen_hand"
+        },
+        {
+          "op": "draw",
+          "amount": 4
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 3→4，其余不变。",
+      "description_upgraded": "弃1张牌，抽4张牌。"
+    },
+    {
+      "id": "0104103",
+      "name": "爵士好猫",
+      "source_description": "造成3点伤害。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 65,
+        "id": "0104103"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "轻快拨弦",
+      "owner_names": [
+        "要乐奈"
+      ],
+      "owner_ids": [
+        "0204101"
+      ],
+      "type": "attack",
+      "cost": 0,
+      "pool_index": 5,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 3,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0104103",
+      "image_path": "",
+      "description": "造成3点伤害。消耗。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 6,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 3→6，其余不变。",
+      "description_upgraded": "造成6点伤害。消耗。"
+    },
+    {
+      "id": "0104202",
+      "name": "外婆说的",
+      "source_description": "白猫下一次协同伤害+3。抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 66,
+        "id": "0104202"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "猫语灵感",
+      "owner_names": [
+        "要乐奈"
+      ],
+      "owner_ids": [
+        "0204101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 6,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "cat_bonus",
+          "amount": 3,
+          "duration": "next_cat_attack"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "icon_key": "card_0104202",
+      "image_path": "",
+      "description": "白猫下一次协同伤害+3。抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "cat_bonus",
+          "amount": 3,
+          "duration": "next_cat_attack"
+        },
+        {
+          "op": "draw",
+          "amount": 2
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 1→2，其余不变。",
+      "description_upgraded": "白猫下一次协同伤害+3。抽2张牌。"
+    },
+    {
+      "id": "0104104",
+      "name": "开团大师",
+      "source_description": "造成12点伤害。白猫额外协同1次。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 67,
+        "id": "0104104"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "猫咪突袭",
+      "owner_names": [
+        "要乐奈"
+      ],
+      "owner_ids": [
+        "0204101"
+      ],
+      "type": "attack",
+      "cost": 2,
+      "pool_index": 7,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 12,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "cat_attack",
+          "amount": 2,
+          "target": "enemy",
+          "use_cat_stats": true
+        }
+      ],
+      "icon_key": "card_0104104",
+      "image_path": "",
+      "description": "造成12点伤害。白猫额外协同1次。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 15,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "cat_attack",
+          "amount": 2,
+          "target": "enemy",
+          "use_cat_stats": true
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 12→15，其余不变。",
+      "description_upgraded": "造成15点伤害。白猫额外协同1次。"
+    },
+    {
+      "id": "0104203",
+      "name": "吃完就跑",
+      "source_description": "获得3点格挡。抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 68,
+        "id": "0104203"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "灵活脱身",
+      "owner_names": [
+        "要乐奈"
+      ],
+      "owner_ids": [
+        "0204101"
+      ],
+      "type": "skill",
+      "cost": 0,
+      "pool_index": 8,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "icon_key": "card_0104203",
+      "image_path": "",
+      "description": "获得3点格挡。抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 6,
+          "target": "party"
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 3→6，其余不变。",
+      "description_upgraded": "获得6点格挡。抽1张牌。"
+    },
+    {
+      "id": "0104105",
+      "name": "猫猫骂人",
+      "source_description": "造成5点伤害。敌人下一次攻击伤害减少2。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 69,
+        "id": "0104105"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "急促音符",
+      "owner_names": [
+        "要乐奈"
+      ],
+      "owner_ids": [
+        "0204101"
+      ],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 9,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 5,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "weaken",
+          "amount": 2,
+          "target": "enemy",
+          "duration": "next_enemy_attack",
+          "uses": 1
+        }
+      ],
+      "icon_key": "card_0104105",
+      "image_path": "",
+      "description": "造成5点伤害。敌人下一次攻击伤害减少2。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 8,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "weaken",
+          "amount": 2,
+          "target": "enemy",
+          "duration": "next_enemy_attack",
+          "uses": 1
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 5→8，其余不变。",
+      "description_upgraded": "造成8点伤害。敌人下一次攻击伤害减少2。"
+    },
+    {
+      "id": "0104302",
+      "name": "神秘野猫",
+      "source_description": "本场战斗中，每回合首次打出乐奈攻击牌后抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 70,
+        "id": "0104302"
+      },
+      "implemented": true,
+      "notes": [
+        "原型规则：能力牌打出后进入独立生效区，本场不再洗回；不等于永久删牌或消耗。"
+      ],
+      "formal_name": "自由连奏",
+      "owner_names": [
+        "要乐奈"
+      ],
+      "owner_ids": [
+        "0204101"
+      ],
+      "type": "power",
+      "cost": 2,
+      "pool_index": 10,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "after_attack",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "draw",
+              "amount": 1
+            }
+          ],
+          "duration": "battle",
+          "owner_id": "0204101"
+        }
+      ],
+      "icon_key": "card_0104302",
+      "image_path": "",
+      "description": "本场战斗中，每回合首次打出乐奈攻击牌后抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "after_attack",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "draw",
+              "amount": 2
+            }
+          ],
+          "duration": "battle",
+          "owner_id": "0204101"
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个抽牌效果 1→2，其余不变。",
+      "description_upgraded": "本场战斗中，每回合首次打出乐奈攻击牌后抽2张牌。"
+    },
+    {
+      "id": "0105102",
+      "name": "立希向前冲",
+      "source_description": "造成7点伤害。获得2点格挡。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 71,
+        "id": "0105102"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "向前节拍",
+      "owner_names": [
+        "椎名立希"
+      ],
+      "owner_ids": [
+        "0205101"
+      ],
+      "type": "attack",
+      "cost": 1,
+      "pool_index": 5,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 7,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        }
+      ],
+      "icon_key": "card_0105102",
+      "image_path": "",
+      "description": "造成7点伤害。获得2点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 10,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 7→10，其余不变。",
+      "description_upgraded": "造成10点伤害。获得2点格挡。"
+    },
+    {
+      "id": "0105204",
+      "name": "应当立希",
+      "source_description": "获得8点格挡。若已有格挡，抽1张牌。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 72,
+        "id": "0105204"
+      },
+      "implemented": true,
+      "notes": [
+        "“已有格挡”按出牌前格挡快照判定。"
+      ],
+      "formal_name": "严格排练",
+      "owner_names": [
+        "椎名立希"
+      ],
+      "owner_ids": [
+        "0205101"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "pool_index": 6,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 8,
+          "target": "party"
+        },
+        {
+          "op": "draw",
+          "amount": 1,
+          "condition": "block_before_play"
+        }
+      ],
+      "icon_key": "card_0105204",
+      "image_path": "",
+      "description": "获得8点格挡。若已有格挡，抽1张牌。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 11,
+          "target": "party"
+        },
+        {
+          "op": "draw",
+          "amount": 1,
+          "condition": "block_before_play"
+        }
+      ],
+      "cost_upgraded": 1,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 8→11，其余不变。",
+      "description_upgraded": "获得11点格挡。若已有格挡，抽1张牌。"
+    },
+    {
+      "id": "0105301",
+      "name": "压力是对的",
+      "source_description": "本场战斗中，每回合首次反击伤害+3。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 73,
+        "id": "0105301"
+      },
+      "implemented": true,
+      "notes": [
+        "原型规则：能力牌打出后进入独立生效区，本场不再洗回；不等于永久删牌或消耗。"
+      ],
+      "formal_name": "严密防线",
+      "owner_names": [
+        "椎名立希"
+      ],
+      "owner_ids": [
+        "0205101"
+      ],
+      "type": "power",
+      "cost": 1,
+      "pool_index": 7,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "before_counter",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "counter_damage_current",
+              "amount": 3
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "icon_key": "card_0105301",
+      "image_path": "",
+      "description": "本场战斗中，每回合首次反击伤害+3。",
+      "upgrade_operations": [
+        {
+          "op": "power",
+          "amount": 0,
+          "event": "before_counter",
+          "limit": "once_per_turn",
+          "operations": [
+            {
+              "op": "counter_damage_current",
+              "amount": 3
+            }
+          ],
+          "duration": "battle"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "本场战斗中，每回合首次反击伤害+3。\n升级：费用1→0。"
+    },
+    {
+      "id": "0105205",
+      "name": "打工夜班",
+      "source_description": "获得1点能量。消耗。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 74,
+        "id": "0105205"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "后台支援",
+      "owner_names": [
+        "椎名立希"
+      ],
+      "owner_ids": [
+        "0205101"
+      ],
+      "type": "skill",
+      "cost": 0,
+      "pool_index": 8,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "energy",
+          "amount": 1
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "icon_key": "card_0105205",
+      "image_path": "",
+      "description": "获得1点能量。消耗。",
+      "upgrade_operations": [
+        {
+          "op": "energy",
+          "amount": 2
+        },
+        {
+          "op": "exhaust",
+          "amount": 0
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个能量效果 1→2，其余不变。",
+      "description_upgraded": "获得2点能量。消耗。"
+    },
+    {
+      "id": "0105103",
+      "name": "再哈一次",
+      "source_description": "造成4点伤害3次。若有格挡，再造成4点伤害。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 75,
+        "id": "0105103"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "连续重击",
+      "owner_names": [
+        "椎名立希"
+      ],
+      "owner_ids": [
+        "0205101"
+      ],
+      "type": "attack",
+      "cost": 2,
+      "pool_index": 9,
+      "min_stage": 1,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "damage",
+          "amount": 4,
+          "hits": 3,
+          "target": "enemy"
+        },
+        {
+          "op": "damage",
+          "amount": 4,
+          "hits": 1,
+          "target": "enemy",
+          "condition": "has_block"
+        }
+      ],
+      "icon_key": "card_0105103",
+      "image_path": "",
+      "description": "造成4点伤害3次。若有格挡，再造成4点伤害。",
+      "upgrade_operations": [
+        {
+          "op": "damage",
+          "amount": 5,
+          "hits": 3,
+          "target": "enemy"
+        },
+        {
+          "op": "damage",
+          "amount": 4,
+          "hits": 1,
+          "target": "enemy",
+          "condition": "has_block"
+        }
+      ],
+      "cost_upgraded": 2,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个伤害效果 4→5，其余不变。",
+      "description_upgraded": "造成5点伤害3次。若有格挡，再造成4点伤害。"
+    },
+    {
+      "id": "0105206",
+      "name": "别无视她",
+      "source_description": "获得16点格挡。本回合反击伤害+8。",
+      "source": {
+        "sheet": "卡牌",
+        "row": 76,
+        "id": "0105206"
+      },
+      "implemented": true,
+      "notes": [],
+      "formal_name": "守护宣言",
+      "owner_names": [
+        "椎名立希"
+      ],
+      "owner_ids": [
+        "0205101"
+      ],
+      "type": "skill",
+      "cost": 3,
+      "pool_index": 10,
+      "min_stage": 2,
+      "generated": false,
+      "dual": false,
+      "operations": [
+        {
+          "op": "block",
+          "amount": 16,
+          "target": "party"
+        },
+        {
+          "op": "counter_damage",
+          "amount": 8,
+          "duration": "round"
+        }
+      ],
+      "icon_key": "card_0105206",
+      "image_path": "",
+      "description": "获得16点格挡。本回合反击伤害+8。",
+      "upgrade_operations": [
+        {
+          "op": "block",
+          "amount": 19,
+          "target": "party"
+        },
+        {
+          "op": "counter_damage",
+          "amount": 8,
+          "duration": "round"
+        }
+      ],
+      "cost_upgraded": 3,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：仅首个格挡效果 16→19，其余不变。",
+      "description_upgraded": "获得19点格挡。本回合反击伤害+8。"
+    },
+    {
+      "id": "dual_0301101",
+      "name": "点亮副歌",
+      "formal_name": "点亮副歌",
+      "owner_ids": [
+        "0201101",
+        "0202101"
+      ],
+      "owner_names": [
+        "高松灯",
+        "千早爱音"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "min_stage": 2,
+      "pool_index": 0,
+      "generated": false,
+      "dual": true,
+      "bond_id": "0301101",
+      "operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0301101"
+        }
+      ],
+      "source_description": "获得2格挡；下次攻击+2；再+3伤害。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 2,
+        "id": "0301101"
+      },
+      "implemented": true,
+      "notes": [
+        "由羁绊配置派生的演示双色牌；费用1及获取途径为原型参数，非原表定稿。"
+      ],
+      "icon_key": "bond_0301101",
+      "description": "获得2格挡；下次攻击+2；再+3伤害。",
+      "upgrade_operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0301101"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "获得2格挡；下次攻击+2；再+3伤害。\n升级：费用1→0。"
+    },
+    {
+      "id": "dual_0302101",
+      "name": "留住声线",
+      "formal_name": "留住声线",
+      "owner_ids": [
+        "0201101",
+        "0203101"
+      ],
+      "owner_names": [
+        "高松灯",
+        "长崎素世"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "min_stage": 2,
+      "pool_index": 0,
+      "generated": false,
+      "dual": true,
+      "bond_id": "0302101",
+      "operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0302101"
+        }
+      ],
+      "source_description": "获得2格挡；下次攻击+2。若敌人有看破，回复1点生命。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 3,
+        "id": "0302101"
+      },
+      "implemented": true,
+      "notes": [
+        "由羁绊配置派生的演示双色牌；费用1及获取途径为原型参数，非原表定稿。"
+      ],
+      "icon_key": "bond_0302101",
+      "description": "获得2格挡；下次攻击+2。若敌人有看破，回复1点生命。",
+      "upgrade_operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0302101"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "获得2格挡；下次攻击+2。若敌人有看破，回复1点生命。\n升级：费用1→0。"
+    },
+    {
+      "id": "dual_0303101",
+      "name": "夜猫的诗",
+      "formal_name": "夜猫的诗",
+      "owner_ids": [
+        "0201101",
+        "0204101"
+      ],
+      "owner_names": [
+        "高松灯",
+        "要乐奈"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "min_stage": 2,
+      "pool_index": 0,
+      "generated": false,
+      "dual": true,
+      "bond_id": "0303101",
+      "operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0303101"
+        }
+      ],
+      "source_description": "获得2格挡；下次攻击+2。给白猫下次协同的目标施加1层看破。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 4,
+        "id": "0303101"
+      },
+      "implemented": true,
+      "notes": [
+        "由羁绊配置派生的演示双色牌；费用1及获取途径为原型参数，非原表定稿。"
+      ],
+      "icon_key": "bond_0303101",
+      "description": "获得2格挡；下次攻击+2。给白猫下次协同的目标施加1层看破。",
+      "upgrade_operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0303101"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "获得2格挡；下次攻击+2。给白猫下次协同的目标施加1层看破。\n升级：费用1→0。"
+    },
+    {
+      "id": "dual_0304101",
+      "name": "守住这首歌",
+      "formal_name": "守住这首歌",
+      "owner_ids": [
+        "0201101",
+        "0205101"
+      ],
+      "owner_names": [
+        "高松灯",
+        "椎名立希"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "min_stage": 2,
+      "pool_index": 0,
+      "generated": false,
+      "dual": true,
+      "bond_id": "0304101",
+      "operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0304101"
+        }
+      ],
+      "source_description": "获得2格挡；下次攻击+2；本回合首次反击+4。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 5,
+        "id": "0304101"
+      },
+      "implemented": true,
+      "notes": [
+        "由羁绊配置派生的演示双色牌；费用1及获取途径为原型参数，非原表定稿。"
+      ],
+      "icon_key": "bond_0304101",
+      "description": "获得2格挡；下次攻击+2；本回合首次反击+4。",
+      "upgrade_operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0304101"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "获得2格挡；下次攻击+2；本回合首次反击+4。\n升级：费用1→0。"
+    },
+    {
+      "id": "dual_0305101",
+      "name": "不停的节拍",
+      "formal_name": "不停的节拍",
+      "owner_ids": [
+        "0202101",
+        "0203101"
+      ],
+      "owner_names": [
+        "千早爱音",
+        "长崎素世"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "min_stage": 2,
+      "pool_index": 0,
+      "generated": false,
+      "dual": true,
+      "bond_id": "0305101",
+      "operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0305101"
+        }
+      ],
+      "source_description": "获得2格挡；下次攻击+2。每回合前3次该羁绊额外获得1能量。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 6,
+        "id": "0305101"
+      },
+      "implemented": true,
+      "notes": [
+        "由羁绊配置派生的演示双色牌；费用1及获取途径为原型参数，非原表定稿。"
+      ],
+      "icon_key": "bond_0305101",
+      "description": "获得2格挡；下次攻击+2。每回合前3次该羁绊额外获得1能量。",
+      "upgrade_operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0305101"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "获得2格挡；下次攻击+2。每回合前3次该羁绊额外获得1能量。\n升级：费用1→0。"
+    },
+    {
+      "id": "dual_0306101",
+      "name": "乱入独奏",
+      "formal_name": "乱入独奏",
+      "owner_ids": [
+        "0202101",
+        "0204101"
+      ],
+      "owner_names": [
+        "千早爱音",
+        "要乐奈"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "min_stage": 2,
+      "pool_index": 0,
+      "generated": false,
+      "dual": true,
+      "bond_id": "0306101",
+      "operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0306101"
+        }
+      ],
+      "source_description": "获得2格挡；下次攻击+2；白猫立即协同1次。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 7,
+        "id": "0306101"
+      },
+      "implemented": true,
+      "notes": [
+        "由羁绊配置派生的演示双色牌；费用1及获取途径为原型参数，非原表定稿。"
+      ],
+      "icon_key": "bond_0306101",
+      "description": "获得2格挡；下次攻击+2；白猫立即协同1次。",
+      "upgrade_operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0306101"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "获得2格挡；下次攻击+2；白猫立即协同1次。\n升级：费用1→0。"
+    },
+    {
+      "id": "dual_0307101",
+      "name": "同步重拍",
+      "formal_name": "同步重拍",
+      "owner_ids": [
+        "0202101",
+        "0205101"
+      ],
+      "owner_names": [
+        "千早爱音",
+        "椎名立希"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "min_stage": 2,
+      "pool_index": 0,
+      "generated": false,
+      "dual": true,
+      "bond_id": "0307101",
+      "operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0307101"
+        }
+      ],
+      "source_description": "获得2格挡；下次攻击+2。本回合首次反击+2伤害。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 8,
+        "id": "0307101"
+      },
+      "implemented": true,
+      "notes": [
+        "由羁绊配置派生的演示双色牌；费用1及获取途径为原型参数，非原表定稿。"
+      ],
+      "icon_key": "bond_0307101",
+      "description": "获得2格挡；下次攻击+2。本回合首次反击+2伤害。",
+      "upgrade_operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0307101"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "获得2格挡；下次攻击+2。本回合首次反击+2伤害。\n升级：费用1→0。"
+    },
+    {
+      "id": "dual_0308101",
+      "name": "温柔的即兴",
+      "formal_name": "温柔的即兴",
+      "owner_ids": [
+        "0203101",
+        "0204101"
+      ],
+      "owner_names": [
+        "长崎素世",
+        "要乐奈"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "min_stage": 2,
+      "pool_index": 0,
+      "generated": false,
+      "dual": true,
+      "bond_id": "0308101",
+      "operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0308101"
+        }
+      ],
+      "source_description": "获得2格挡；下次攻击+2。回复1点生命，白猫下次协同+1伤害。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 9,
+        "id": "0308101"
+      },
+      "implemented": true,
+      "notes": [
+        "由羁绊配置派生的演示双色牌；费用1及获取途径为原型参数，非原表定稿。"
+      ],
+      "icon_key": "bond_0308101",
+      "description": "获得2格挡；下次攻击+2。回复1点生命，白猫下次协同+1伤害。",
+      "upgrade_operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0308101"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "获得2格挡；下次攻击+2。回复1点生命，白猫下次协同+1伤害。\n升级：费用1→0。"
+    },
+    {
+      "id": "dual_0309101",
+      "name": "稳定拍点",
+      "formal_name": "稳定拍点",
+      "owner_ids": [
+        "0203101",
+        "0205101"
+      ],
+      "owner_names": [
+        "长崎素世",
+        "椎名立希"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "min_stage": 2,
+      "pool_index": 0,
+      "generated": false,
+      "dual": true,
+      "bond_id": "0309101",
+      "operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0309101"
+        }
+      ],
+      "source_description": "获得2格挡；下次攻击+2；再获得4格挡。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 10,
+        "id": "0309101"
+      },
+      "implemented": true,
+      "notes": [
+        "由羁绊配置派生的演示双色牌；费用1及获取途径为原型参数，非原表定稿。"
+      ],
+      "icon_key": "bond_0309101",
+      "description": "获得2格挡；下次攻击+2；再获得4格挡。",
+      "upgrade_operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0309101"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "获得2格挡；下次攻击+2；再获得4格挡。\n升级：费用1→0。"
+    },
+    {
+      "id": "dual_0310101",
+      "name": "守护即兴",
+      "formal_name": "守护即兴",
+      "owner_ids": [
+        "0204101",
+        "0205101"
+      ],
+      "owner_names": [
+        "要乐奈",
+        "椎名立希"
+      ],
+      "type": "skill",
+      "cost": 1,
+      "min_stage": 2,
+      "pool_index": 0,
+      "generated": false,
+      "dual": true,
+      "bond_id": "0310101",
+      "operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0310101"
+        }
+      ],
+      "source_description": "获得2格挡；下次攻击+2。额外获得2点格挡。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 11,
+        "id": "0310101"
+      },
+      "implemented": true,
+      "notes": [
+        "由羁绊配置派生的演示双色牌；费用1及获取途径为原型参数，非原表定稿。"
+      ],
+      "icon_key": "bond_0310101",
+      "description": "获得2格挡；下次攻击+2。额外获得2点格挡。",
+      "upgrade_operations": [
+        {
+          "op": "bond",
+          "amount": 1,
+          "bond_id": "0310101"
+        }
+      ],
+      "cost_upgraded": 0,
+      "upgrade_is_prototype": true,
+      "upgrade_notes": "原型升级：费用 1→0，效果不变。",
+      "description_upgraded": "获得2格挡；下次攻击+2。额外获得2点格挡。\n升级：费用1→0。"
+    }
+  ],
+  "characters": [
+    {
+      "id": "0201101",
+      "name": "高松灯",
+      "source_description": "回合开始给随机敌人挂上1层看破（优先精英怪）",
+      "source": {
+        "sheet": "角色",
+        "row": 2,
+        "id": "0201101"
+      },
+      "implemented": true,
+      "notes": [],
+      "color": "#78B7E8",
+      "role": "看破 · 增伤",
+      "triggers": [
+        {
+          "event": "turn_start",
+          "operations": [
+            {
+              "op": "exposed",
+              "amount": 1,
+              "target": "enemy",
+              "selection": "random_elite_priority"
+            }
+          ]
+        }
+      ],
+      "card_ids": [
+        "0101201",
+        "0101101",
+        "0101202",
+        "0101102",
+        "0101203",
+        "0101204",
+        "0101205",
+        "0101301",
+        "0101103",
+        "0101104"
+      ]
+    },
+    {
+      "id": "0202101",
+      "name": "千早爱音",
+      "source_description": "每打出1张自己的角色牌，先结算该牌，再使爱音自身本回合力量+1。",
+      "source": {
+        "sheet": "角色",
+        "row": 3,
+        "id": "0202101"
+      },
+      "implemented": true,
+      "notes": [],
+      "color": "#F287B7",
+      "role": "多动 · 连击",
+      "triggers": [
+        {
+          "event": "owner_card_played",
+          "operations": [
+            {
+              "op": "strength",
+              "amount": 1,
+              "target": "owner",
+              "duration": "turn"
+            }
+          ]
+        }
+      ],
+      "card_ids": [
+        "0102101",
+        "0102201",
+        "0102102",
+        "0102103",
+        "0102202",
+        "0102203",
+        "0102204",
+        "0102104",
+        "0102105",
+        "0102106"
+      ]
+    },
+    {
+      "id": "0203101",
+      "name": "长崎素世",
+      "source_description": "回合结束回4血",
+      "source": {
+        "sheet": "角色",
+        "row": 4,
+        "id": "0203101"
+      },
+      "implemented": true,
+      "notes": [],
+      "color": "#F0D37A",
+      "role": "治疗 · 补能",
+      "triggers": [
+        {
+          "event": "player_turn_end",
+          "operations": [
+            {
+              "op": "heal",
+              "amount": 4,
+              "target": "party"
+            }
+          ]
+        }
+      ],
+      "card_ids": [
+        "0103201",
+        "0103202",
+        "0103203",
+        "0103301",
+        "0103101",
+        "0103204",
+        "0103102",
+        "0103302",
+        "0103205",
+        "0103206"
+      ]
+    },
+    {
+      "id": "0205101",
+      "name": "椎名立希",
+      "source_description": "每次获得格挡，获得1次反击；默认每次反击3点。敌人一次完整攻击后消耗1次。",
+      "source": {
+        "sheet": "角色",
+        "row": 5,
+        "id": "0205101"
+      },
+      "implemented": true,
+      "notes": [],
+      "color": "#B49BE5",
+      "role": "格挡 · 反击",
+      "triggers": [
+        {
+          "event": "block_gained",
+          "operations": [
+            {
+              "op": "counter",
+              "amount": 1,
+              "damage": 3,
+              "duration": "round"
+            }
+          ]
+        }
+      ],
+      "card_ids": [
+        "0105201",
+        "0105202",
+        "0105101",
+        "0105203",
+        "0105102",
+        "0105204",
+        "0105301",
+        "0105205",
+        "0105103",
+        "0105206"
+      ]
+    },
+    {
+      "id": "0204101",
+      "name": "要乐奈",
+      "source_description": "开局获得一只白猫，乐奈攻击会协同打2",
+      "source": {
+        "sheet": "角色",
+        "row": 6,
+        "id": "0204101"
+      },
+      "implemented": true,
+      "notes": [],
+      "color": "#7BD5BD",
+      "role": "白猫 · 协同",
+      "triggers": [
+        {
+          "event": "battle_start",
+          "operations": [
+            {
+              "op": "cats",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "event": "owner_attack",
+          "operations": [
+            {
+              "op": "cat_attack",
+              "amount": 2,
+              "target": "enemy",
+              "use_cat_stats": true
+            }
+          ]
+        }
+      ],
+      "card_ids": [
+        "0104101",
+        "0104102",
+        "0104201",
+        "0104301",
+        "0104103",
+        "0104202",
+        "0104104",
+        "0104203",
+        "0104105",
+        "0104302"
+      ]
+    }
+  ],
+  "bonds": [
+    {
+      "id": "0301101",
+      "name": "点亮副歌",
+      "source_description": "获得2格挡；下次攻击+2；再+3伤害。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 2,
+        "id": "0301101"
+      },
+      "implemented": true,
+      "notes": [
+        "“再+3/5伤害”暂并入下一次攻击固定加伤，待确认。"
+      ],
+      "owner_ids": [
+        "0201101",
+        "0202101"
+      ],
+      "tier": "重点",
+      "source_team_description": "",
+      "source_battle_description": "爱音局内第一次进攻附带一次看破",
+      "source_upgraded_description": "获得3格挡；下次攻击+3；再+5伤害。",
+      "upgraded_id": "0301201",
+      "operations": [
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        }
+      ],
+      "upgraded_operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        },
+        {
+          "op": "flat",
+          "amount": 5,
+          "duration": "turn"
+        }
+      ],
+      "triggers": [
+        {
+          "event": "owner_attack",
+          "owner_id": "0202101",
+          "limit": "once_per_battle",
+          "operations": [
+            {
+              "op": "exposed",
+              "amount": 1,
+              "target": "enemy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0302101",
+      "name": "留住声线",
+      "source_description": "获得2格挡；下次攻击+2。若敌人有看破，回复1点生命。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 3,
+        "id": "0302101"
+      },
+      "implemented": true,
+      "notes": [],
+      "owner_ids": [
+        "0201101",
+        "0203101"
+      ],
+      "tier": "普通",
+      "source_team_description": "每回合结束+1血",
+      "source_battle_description": "",
+      "source_upgraded_description": "获得3格挡；下次攻击+3。若敌人有看破，回复2点生命。",
+      "upgraded_id": "0302201",
+      "operations": [
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        },
+        {
+          "op": "heal",
+          "amount": 1,
+          "target": "party",
+          "condition": "any_enemy_exposed"
+        }
+      ],
+      "upgraded_operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        },
+        {
+          "op": "heal",
+          "amount": 2,
+          "target": "party",
+          "condition": "any_enemy_exposed"
+        }
+      ],
+      "triggers": [
+        {
+          "event": "player_turn_end",
+          "operations": [
+            {
+              "op": "heal",
+              "amount": 1,
+              "target": "party"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0303101",
+      "name": "夜猫的诗",
+      "source_description": "获得2格挡；下次攻击+2。给白猫下次协同的目标施加1层看破。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 4,
+        "id": "0303101"
+      },
+      "implemented": true,
+      "notes": [],
+      "owner_ids": [
+        "0201101",
+        "0204101"
+      ],
+      "tier": "普通",
+      "source_team_description": "猫猫伤害+1",
+      "source_battle_description": "",
+      "source_upgraded_description": "获得3格挡；下次攻击+3。改为施加2层看破。",
+      "upgraded_id": "0303201",
+      "operations": [
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        },
+        {
+          "op": "cat_exposed",
+          "amount": 1,
+          "duration": "next_cat_attack"
+        }
+      ],
+      "upgraded_operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        },
+        {
+          "op": "cat_exposed",
+          "amount": 2,
+          "duration": "next_cat_attack"
+        }
+      ],
+      "triggers": [
+        {
+          "event": "battle_start",
+          "operations": [
+            {
+              "op": "cat_base_bonus",
+              "amount": 1,
+              "duration": "battle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0304101",
+      "name": "守住这首歌",
+      "source_description": "获得2格挡；下次攻击+2；本回合首次反击+4。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 5,
+        "id": "0304101"
+      },
+      "implemented": true,
+      "notes": [],
+      "owner_ids": [
+        "0201101",
+        "0205101"
+      ],
+      "tier": "重点",
+      "source_team_description": "立希回合结束额外获得1次反击，反击伤害+2",
+      "source_battle_description": "",
+      "source_upgraded_description": "获得3格挡；下次攻击+3；本回合首次反击+7。",
+      "upgraded_id": "0304201",
+      "operations": [
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        },
+        {
+          "op": "counter_first_bonus",
+          "amount": 4,
+          "duration": "round"
+        }
+      ],
+      "upgraded_operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        },
+        {
+          "op": "counter_first_bonus",
+          "amount": 7,
+          "duration": "round"
+        }
+      ],
+      "triggers": [
+        {
+          "event": "player_turn_end",
+          "operations": [
+            {
+              "op": "counter",
+              "amount": 1,
+              "duration": "round"
+            },
+            {
+              "op": "counter_damage",
+              "amount": 2,
+              "duration": "round"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0305101",
+      "name": "不停的节拍",
+      "source_description": "获得2格挡；下次攻击+2。每回合前3次该羁绊额外获得1能量。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 6,
+        "id": "0305101"
+      },
+      "implemented": true,
+      "notes": [],
+      "owner_ids": [
+        "0202101",
+        "0203101"
+      ],
+      "tier": "重点",
+      "source_team_description": "",
+      "source_battle_description": "爱音与素世每次交替打出角色牌后，生成1张0费【哈！】加入手牌；同回合可多次生成。",
+      "source_upgraded_description": "获得3格挡；下次攻击+3。每回合前3次该羁绊额外获得1能量，前2次额外抽1张牌。",
+      "upgraded_id": "0305201",
+      "operations": [
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        },
+        {
+          "op": "energy",
+          "amount": 1
+        }
+      ],
+      "upgraded_operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        },
+        {
+          "op": "energy",
+          "amount": 1
+        },
+        {
+          "op": "draw",
+          "amount": 1
+        }
+      ],
+      "triggers": [
+        {
+          "event": "pair_alternation",
+          "operations": [
+            {
+              "op": "generate",
+              "amount": 1,
+              "card_id": "0102199"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0306101",
+      "name": "乱入独奏",
+      "source_description": "获得2格挡；下次攻击+2；白猫立即协同1次。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 7,
+        "id": "0306101"
+      },
+      "implemented": true,
+      "notes": [],
+      "owner_ids": [
+        "0202101",
+        "0204101"
+      ],
+      "tier": "重点",
+      "source_team_description": "",
+      "source_battle_description": "逗猫棒，爱音每次进攻，乐奈一只猫会附加伤害",
+      "source_upgraded_description": "获得3格挡；下次攻击+3；白猫立即协同2次。",
+      "upgraded_id": "0306201",
+      "operations": [
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        },
+        {
+          "op": "cat_attack",
+          "amount": 2,
+          "target": "enemy",
+          "use_cat_stats": true
+        }
+      ],
+      "upgraded_operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        },
+        {
+          "op": "cat_attack",
+          "amount": 2,
+          "hits": 2,
+          "target": "enemy",
+          "use_cat_stats": true
+        }
+      ],
+      "triggers": [
+        {
+          "event": "owner_attack",
+          "owner_id": "0202101",
+          "operations": [
+            {
+              "op": "cat_attack",
+              "amount": 2,
+              "target": "enemy",
+              "use_cat_stats": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0307101",
+      "name": "同步重拍",
+      "source_description": "获得2格挡；下次攻击+2。本回合首次反击+2伤害。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 8,
+        "id": "0307101"
+      },
+      "implemented": true,
+      "notes": [
+        "同队效果的下回合叠层未给数值，不启用该层；普通/升阶连携已配置。"
+      ],
+      "owner_ids": [
+        "0202101",
+        "0205101"
+      ],
+      "tier": "普通",
+      "source_team_description": "哈！立希反击时候，爱音可以给下回合叠层",
+      "source_battle_description": "",
+      "source_upgraded_description": "获得3格挡；下次攻击+3。本回合首次反击+3伤害。",
+      "upgraded_id": "0307201",
+      "operations": [
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        },
+        {
+          "op": "counter_first_bonus",
+          "amount": 2,
+          "duration": "round"
+        }
+      ],
+      "upgraded_operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        },
+        {
+          "op": "counter_first_bonus",
+          "amount": 3,
+          "duration": "round"
+        }
+      ],
+      "triggers": []
+    },
+    {
+      "id": "0308101",
+      "name": "温柔的即兴",
+      "source_description": "获得2格挡；下次攻击+2。回复1点生命，白猫下次协同+1伤害。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 9,
+        "id": "0308101"
+      },
+      "implemented": true,
+      "notes": [],
+      "owner_ids": [
+        "0203101",
+        "0204101"
+      ],
+      "tier": "普通",
+      "source_team_description": "",
+      "source_battle_description": "",
+      "source_upgraded_description": "获得3格挡；下次攻击+3。回复2点生命，白猫下次协同+2伤害。",
+      "upgraded_id": "0308201",
+      "operations": [
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        },
+        {
+          "op": "heal",
+          "amount": 1,
+          "target": "party"
+        },
+        {
+          "op": "cat_bonus",
+          "amount": 1,
+          "duration": "next_cat_attack"
+        }
+      ],
+      "upgraded_operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        },
+        {
+          "op": "heal",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "cat_bonus",
+          "amount": 2,
+          "duration": "next_cat_attack"
+        }
+      ],
+      "triggers": []
+    },
+    {
+      "id": "0309101",
+      "name": "稳定拍点",
+      "source_description": "获得2格挡；下次攻击+2；再获得4格挡。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 10,
+        "id": "0309101"
+      },
+      "implemented": true,
+      "notes": [],
+      "owner_ids": [
+        "0203101",
+        "0205101"
+      ],
+      "tier": "重点",
+      "source_team_description": "",
+      "source_battle_description": "立希反击时候+1血",
+      "source_upgraded_description": "获得3格挡；下次攻击+3；再获得6格挡。",
+      "upgraded_id": "0309201",
+      "operations": [
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        },
+        {
+          "op": "block",
+          "amount": 4,
+          "target": "party"
+        }
+      ],
+      "upgraded_operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        },
+        {
+          "op": "block",
+          "amount": 6,
+          "target": "party"
+        }
+      ],
+      "triggers": [
+        {
+          "event": "counter",
+          "operations": [
+            {
+              "op": "heal",
+              "amount": 1,
+              "target": "party"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0310101",
+      "name": "守护即兴",
+      "source_description": "获得2格挡；下次攻击+2。额外获得2点格挡。",
+      "source": {
+        "sheet": "羁绊",
+        "row": 11,
+        "id": "0310101"
+      },
+      "implemented": true,
+      "notes": [],
+      "owner_ids": [
+        "0204101",
+        "0205101"
+      ],
+      "tier": "普通",
+      "source_team_description": "",
+      "source_battle_description": "反击时候，猫猫攻击",
+      "source_upgraded_description": "获得3格挡；下次攻击+3。额外获得3点格挡。",
+      "upgraded_id": "0310201",
+      "operations": [
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 2,
+          "duration": "turn"
+        },
+        {
+          "op": "block",
+          "amount": 2,
+          "target": "party"
+        }
+      ],
+      "upgraded_operations": [
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        },
+        {
+          "op": "flat",
+          "amount": 3,
+          "duration": "turn"
+        },
+        {
+          "op": "block",
+          "amount": 3,
+          "target": "party"
+        }
+      ],
+      "triggers": [
+        {
+          "event": "counter",
+          "operations": [
+            {
+              "op": "cat_attack",
+              "amount": 2,
+              "target": "enemy",
+              "use_cat_stats": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "id": "OC_ART_033_ASSET_CANDIDATE_MAP_V01",
+  "request_id": "PLN-20261019-005",
+  "at": "2026-10-19T00:34:50.075307+08:00",
+  "status": "material_candidates_technical_pass_not_integrated_not_user_approved",
+  "game_code_modified": false,
+  "user_art_approval": false,
+  "standing": {
+    "existing_character_id": "0203101",
+    "visual_variant": "magical",
+    "creates_new_character_id": false,
+    "raw": "素世变身候选/CHR_0203101_magical_right_v01_RAW_CANDIDATE.png",
+    "engine": "引擎候选/CHR_0203101_magical_right_v01_640x960_CANDIDATE.png",
+    "engine_sha256": "c3dca2d1e06d5a71b5d08518cb79d75e532f75bb4e407b947ef08dbd18d99677",
+    "engine_size": [
+      640,
+      960
+    ],
+    "logical_foot_anchor": [
+      320,
+      944
+    ],
+    "manual_landmarks": {
+      "raw": {
+        "main_hair_crown": [
+          520,
+          100
+        ],
+        "chin": [
+          577,
+          678
+        ],
+        "head_accessories_top": [
+          698,
+          13
+        ],
+        "note": "目视近似，约±12原图像素；不是程序精确检测的人体标志。鞋底阈值和脚印范围另为程序实测。"
+      },
+      "stage": {
+        "main_hair_crown": [
+          291.76,
+          169.095
+        ],
+        "chin": [
+          322.865,
+          484.514
+        ],
+        "head_accessories_top": [
+          388.896,
+          121.619
+        ]
+      },
+      "physical_head_ratio_claim": null,
+      "adapter_recommendation": "不能套用旧制服素世源坐标。建议新建UI030 RoleProportions profile，以本图近似发顶/下巴及实测鞋底重新对齐；先在独立UI副本目视确认，禁止据本表宣称精确2.6头身。"
+    },
+    "formal_engine_path": "C:\\Users\\叶域杰\\Desktop\\作品集\\015_our cards\\美术\\02_角色\\魔法少女素世_候选_20261019\\CHR_0203101_magical_right_v01_640x960_CANDIDATE.png",
+    "limits": "New variant needs independent scale/proportion review; old uniform coordinates cannot be applied blindly."
+  },
+  "cards": [
+    {
+      "card_id": "0101201",
+      "raw": "卡图候选/CARD_0101201_小石头_候选_v01_原图.png",
+      "crop": "引擎候选/CARD_0101201_小石头_v01_CROP_1536x960_CANDIDATE.png",
+      "engine": "引擎候选/CARD_0101201_小石头_v01_960x600_CANDIDATE.png",
+      "engine_size": [
+        960,
+        600
+      ],
+      "engine_sha256": "06d66db137ad39be278fc31c437e025897053ca9a2d1bdb6294b95e3dae58cf8",
+      "source_crop_xywh": [
+        0,
+        32,
+        1536,
+        960
+      ],
+      "source_uv_xywh": [
+        0.0,
+        0.03125,
+        1.0,
+        0.9375
+      ],
+      "focal_boxes": {
+        "face": {
+          "source_bbox_xyxy_manual_approx": [
+            448,
+            230,
+            992,
+            632
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            280.0,
+            123.75,
+            620.0,
+            375.0
+          ]
+        },
+        "hands_and_stone": {
+          "source_bbox_xyxy_manual_approx": [
+            716,
+            603,
+            981,
+            829
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            447.5,
+            356.875,
+            613.125,
+            498.125
+          ]
+        }
+      },
+      "formal_engine_path": "C:\\Users\\叶域杰\\Desktop\\作品集\\015_our cards\\美术\\06_卡牌\\首批5项_候选_20261019\\引擎版\\CARD_0101201_小石头_v01_960x600_CANDIDATE.png",
+      "text_in_image": false,
+      "style_approval": false,
+      "integrated": false
+    },
+    {
+      "card_id": "0102204",
+      "raw": "卡图候选/CARD_0102204_黑框眼镜_候选_v01_原图.png",
+      "crop": "引擎候选/CARD_0102204_黑框眼镜_v01_CROP_1536x960_CANDIDATE.png",
+      "engine": "引擎候选/CARD_0102204_黑框眼镜_v01_960x600_CANDIDATE.png",
+      "engine_size": [
+        960,
+        600
+      ],
+      "engine_sha256": "36d73e9a6d57255e2b4ffd6a058a80effef1ef79ccbbe6445430d7d457c662e6",
+      "source_crop_xywh": [
+        0,
+        32,
+        1536,
+        960
+      ],
+      "source_uv_xywh": [
+        0.0,
+        0.03125,
+        1.0,
+        0.9375
+      ],
+      "focal_boxes": {
+        "face_and_glasses": {
+          "source_bbox_xyxy_manual_approx": [
+            548,
+            245,
+            1043,
+            611
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            342.5,
+            133.125,
+            651.875,
+            361.875
+          ]
+        },
+        "adjusting_hand": {
+          "source_bbox_xyxy_manual_approx": [
+            1004,
+            357,
+            1173,
+            603
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            627.5,
+            203.125,
+            733.125,
+            356.875
+          ]
+        }
+      },
+      "formal_engine_path": "C:\\Users\\叶域杰\\Desktop\\作品集\\015_our cards\\美术\\06_卡牌\\首批5项_候选_20261019\\引擎版\\CARD_0102204_黑框眼镜_v01_960x600_CANDIDATE.png",
+      "text_in_image": false,
+      "style_approval": false,
+      "integrated": false
+    },
+    {
+      "card_id": "0103302",
+      "raw": "卡图候选/CARD_0103302_magical_soyo_v01_RAW_CANDIDATE.png",
+      "crop": "引擎候选/CARD_0103302_魔法少女变身_v01_CROP_1536x960_CANDIDATE.png",
+      "engine": "引擎候选/CARD_0103302_魔法少女变身_v01_960x600_CANDIDATE.png",
+      "engine_size": [
+        960,
+        600
+      ],
+      "engine_sha256": "1a82ab2375a701e196bce64a5e375eae705f562dbd259cfc3891350f5080a773",
+      "source_crop_xywh": [
+        0,
+        32,
+        1536,
+        960
+      ],
+      "source_uv_xywh": [
+        0.0,
+        0.03125,
+        1.0,
+        0.9375
+      ],
+      "focal_boxes": {
+        "face": {
+          "source_bbox_xyxy_manual_approx": [
+            625,
+            280,
+            940,
+            549
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            390.625,
+            155.0,
+            587.5,
+            323.125
+          ]
+        },
+        "hands": {
+          "source_bbox_xyxy_manual_approx": [
+            625,
+            407,
+            944,
+            656
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            390.625,
+            234.375,
+            590.0,
+            390.0
+          ]
+        }
+      },
+      "formal_engine_path": "C:\\Users\\叶域杰\\Desktop\\作品集\\015_our cards\\美术\\06_卡牌\\首批5项_候选_20261019\\引擎版\\CARD_0103302_魔法少女变身_v01_960x600_CANDIDATE.png",
+      "text_in_image": false,
+      "style_approval": false,
+      "integrated": false
+    },
+    {
+      "card_id": "0104201",
+      "raw": "卡图候选/CARD_0104201_v01_RAW_CANDIDATE.png",
+      "crop": "引擎候选/CARD_0104201_抹茶芭菲_v01_CROP_1536x960_CANDIDATE.png",
+      "engine": "引擎候选/CARD_0104201_抹茶芭菲_v01_960x600_CANDIDATE.png",
+      "engine_size": [
+        960,
+        600
+      ],
+      "engine_sha256": "19eefcc4e9533b2530567f9722b7b4ead96999be71a17fe6513e566754b8a68b",
+      "source_crop_xywh": [
+        0,
+        64,
+        1536,
+        960
+      ],
+      "source_uv_xywh": [
+        0.0,
+        0.0625,
+        1.0,
+        0.9375
+      ],
+      "focal_boxes": {
+        "rana_face": {
+          "source_bbox_xyxy_manual_approx": [
+            288,
+            188,
+            795,
+            526
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            180.0,
+            77.5,
+            496.875,
+            288.75
+          ]
+        },
+        "extended_hand": {
+          "source_bbox_xyxy_manual_approx": [
+            815,
+            430,
+            975,
+            585
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            509.375,
+            228.75,
+            609.375,
+            325.625
+          ]
+        },
+        "parfait_glass": {
+          "source_bbox_xyxy_manual_approx": [
+            954,
+            141,
+            1391,
+            1024
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            596.25,
+            48.125,
+            869.375,
+            600.0
+          ]
+        },
+        "cat": {
+          "source_bbox_xyxy_manual_approx": [
+            92,
+            575,
+            977,
+            1024
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            57.5,
+            319.375,
+            610.625,
+            600.0
+          ]
+        }
+      },
+      "formal_engine_path": "C:\\Users\\叶域杰\\Desktop\\作品集\\015_our cards\\美术\\06_卡牌\\首批5项_候选_20261019\\引擎版\\CARD_0104201_抹茶芭菲_v01_960x600_CANDIDATE.png",
+      "text_in_image": false,
+      "style_approval": false,
+      "integrated": false
+    },
+    {
+      "card_id": "0105205",
+      "raw": "卡图候选/CARD_0105205_v01_RAW_CANDIDATE.png",
+      "crop": "引擎候选/CARD_0105205_打工夜班_v01_CROP_1536x960_CANDIDATE.png",
+      "engine": "引擎候选/CARD_0105205_打工夜班_v01_960x600_CANDIDATE.png",
+      "engine_size": [
+        960,
+        600
+      ],
+      "engine_sha256": "361257eb16fb55ca85f81a9976b0c21627d560a98b984e53124d98dda84870ce",
+      "source_crop_xywh": [
+        0,
+        32,
+        1536,
+        960
+      ],
+      "source_uv_xywh": [
+        0.0,
+        0.03125,
+        1.0,
+        0.9375
+      ],
+      "focal_boxes": {
+        "face": {
+          "source_bbox_xyxy_manual_approx": [
+            455,
+            195,
+            875,
+            482
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            284.375,
+            101.875,
+            546.875,
+            281.25
+          ]
+        },
+        "hands_and_panda": {
+          "source_bbox_xyxy_manual_approx": [
+            537,
+            584,
+            1041,
+            776
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            335.625,
+            345.0,
+            650.625,
+            465.0
+          ]
+        },
+        "trays": {
+          "source_bbox_xyxy_manual_approx": [
+            951,
+            635,
+            1427,
+            848
+          ],
+          "inside_exported_source_rect": true,
+          "engine_bbox_xyxy_approx": [
+            594.375,
+            376.875,
+            891.875,
+            510.0
+          ]
+        }
+      },
+      "formal_engine_path": "C:\\Users\\叶域杰\\Desktop\\作品集\\015_our cards\\美术\\06_卡牌\\首批5项_候选_20261019\\引擎版\\CARD_0105205_打工夜班_v01_960x600_CANDIDATE.png",
+      "text_in_image": false,
+      "style_approval": false,
+      "integrated": false
+    }
+  ],
+  "pending": [
+    "Cat breeds/appearance IDs not received; no breed icon produced.",
+    "Other card art is inventory only; do not batch-generate without next explicit selection."
+  ],
+  "source_type": "Original project illustrations by built-in image_gen, not official anime frames."
+}

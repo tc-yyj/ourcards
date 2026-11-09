@@ -1,0 +1,107 @@
+extends RefCounted
+class_name ArtAssets
+const Proportions = preload("res://scripts/ui/role_proportions.gd")
+const NightCatalog = preload("res://scripts/ui/night_art_catalog.gd")
+## UI art only. Missing and future content falls back to the native UI drawings.
+
+const ROOT := "res://assets/art_ui027/"
+const SOYO_CARD_NAMES := {"0103201":"长期素食","0103202":"伯爵红茶","0103203":"跟我回去！","0103301":"惊世一跪","0103101":"为什么要演奏春日影！","0103204":"飞鸟山战役","0103102":"熬夜","0103302":"魔法少女！变身","0103205":"欧内该！瓦达西，","0103206":"复式高层，望海临江","0103199":"魔法少女！飞踢"}
+const SOYO_CARD_REF_FILES := {"0103201":"SOYO-REF-0103201-v02.png","0103202":"SOYO-REF-0103202-v02.jpg","0103203":"SOYO-REF-0103203-v02.png","0103301":"SOYO-REF-0103301-v02.png","0103101":"SOYO-REF-0103101-v02.png","0103204":"SOYO-REF-0103204-v02.png","0103102":"SOYO-REF-0103102-v02.jpg","0103302":"SOYO-REF-0103302-v02.png","0103205":"SOYO-REF-0103205-v02.png","0103206":"SOYO-REF-0103206-v02.png","0103199":"SOYO-REF-0103199-v02.png"}
+const ROLES := {
+	"0201101": "tomori", "0202101": "anon", "0203101": "soyo",
+	"0204101": "rana", "0205101": "taki",
+}
+const ICON_ALIASES := {
+	"hp": "heart", "block": "shield", "gold": "coin", "relic": "bag",
+	"deck": "cards", "draw": "cards", "discard": "cards", "exhaust": "cards",
+	"remove": "trash", "trial": "music", "ensemble": "music", "supply": "chest",
+	"victory": "check", "defeat": "close", "continue": "arrow",
+}
+static var _textures: Dictionary = {}
+static var _portraits: Dictionary = {}
+static var _night_catalog: Dictionary = {}
+static var _night_catalog_loaded := false
+
+static func night_catalog() -> Dictionary:
+	if not _night_catalog_loaded:
+		_night_catalog_loaded = true
+		_night_catalog = NightCatalog.DATA.duplicate(true)
+	return _night_catalog
+
+static func cat_texture(breed_id: String) -> Texture2D:
+	return _texture(str(night_catalog().get("cats", {}).get(breed_id, {}).get("head", "")))
+
+static func cat_mark(breed_id: String) -> Texture2D:
+	return _texture(str(night_catalog().get("cats", {}).get(breed_id, {}).get("mark", "")))
+
+static func form_path(role_id: String) -> String:
+	var entry: Dictionary = night_catalog().get("forms", {}).get(role_id, {})
+	var path := str(entry.get("path", ""))
+	return path if path.begins_with("res://assets/art") else ""
+
+static func _texture(path: String) -> Texture2D:
+	if not _textures.has(path):
+		_textures[path] = load(path) as Texture2D if ResourceLoader.exists(path) else null
+	return _textures[path] as Texture2D
+
+static func role_texture(id: String) -> Texture2D:
+	if not ROLES.has(id):
+		return null
+	return _texture(ROOT + str(ROLES[id]) + ".png")
+
+static func portrait_texture(id: String) -> Texture2D:
+	if _portraits.has(id):
+		return _portraits[id] as Texture2D
+	var source := role_texture(id)
+	if source == null:
+		return null
+	var portrait := AtlasTexture.new()
+	portrait.atlas = source
+	portrait.region = Proportions.portrait_region(id)
+	portrait.filter_clip = true
+	_portraits[id] = portrait
+	return portrait
+
+static func icon(key: String) -> Texture2D:
+	var clean := key.to_lower().replace("status_", "").trim_prefix("ico_")
+	if clean in ["strength", "exposed", "weaken", "counter", "cats", "pressure", "sealed"]:
+		return _texture(ROOT + "status/ICO_status_" + clean + "_v01.svg")
+	clean = str(ICON_ALIASES.get(clean, clean))
+	return _texture(ROOT + "icons/" + clean + ".svg")
+
+static func relic_texture(id: String) -> Texture2D:
+	return _texture(ROOT + "ticket.png") if id == "0402101" else null
+
+static func ink_icon(key: String) -> Texture2D:
+	var clean := str(ICON_ALIASES.get(key.to_lower(), key.to_lower()))
+	return _texture(ROOT + "icons_ink/" + clean + ".svg")
+
+static func card_texture(card: Dictionary) -> Texture2D:
+	if card.get("illustration_texture") is Texture2D:
+		return card.get("illustration_texture") as Texture2D
+	var id := str(card.get("id", card.get("card_id", "")))
+	if SOYO_CARD_NAMES.has(id) and str(card.get("name","")) in [str(SOYO_CARD_NAMES[id]),str(SOYO_CARD_NAMES[id])+"+"]:
+		return _texture("res://assets/art_soyo_card_ref_20261108_v02/"+str(SOYO_CARD_REF_FILES[id]))
+	if id == "0103199":
+		var form_art: Dictionary = night_catalog().get("cards", {}).get("0103199", {})
+		var form_art_path := str(form_art.get("path", ""))
+		if form_art_path.begins_with("res://assets/art"): return _texture(form_art_path)
+	var entry: Dictionary = night_catalog().get("cards", {}).get(id, {})
+	var path := str(entry.get("path", ""))
+	var names: Array = entry.get("card_names", [])
+	var name_matches := names.is_empty() or str(card.get("name", "")) in names
+	# This is the same authored transformation card after the standard upgrade
+	# suffix. Keep every other card's exact-name protection intact.
+	if id == "0103302" and str(card.get("name", "")) == "魔法少女！变身+" and names.has("魔法少女！变身"):
+		name_matches = true
+	if path.begins_with("res://assets/art") and name_matches:
+		return _texture(path)
+	# The old score-handover illustration was authored for the old card topic.
+	# A user-renamed/reworked card must not silently inherit that subject by ID.
+	return _texture(ROOT + "soyo-card.png") if id == "0103201" and str(card.get("name", "")) == "我什么都愿意做" else null
+
+static func background_texture() -> Texture2D:
+	return _texture(ROOT + "room.png")
+
+static func enemy_texture(id: String) -> Texture2D:
+	return _texture(ROOT + "waiter.png") if id == "0501101" else null

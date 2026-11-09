@@ -1,0 +1,105 @@
+{
+  "initial_hp": 80,
+  "initial_attack_copies": 2,
+  "initial_defend_copies": 2,
+  "initial_role_cards": 4,
+  "initial_role_card_ids": {
+    "0201101": [
+      "0101101",
+      "0101101",
+      "0101201",
+      "0101102"
+    ],
+    "0202101": [
+      "0102101",
+      "0102101",
+      "0102204",
+      "0102103"
+    ],
+    "0203101": [
+      "0103101",
+      "0103101",
+      "0103201",
+      "0103102"
+    ],
+    "0204101": [
+      "0104101",
+      "0104101",
+      "0104201",
+      "0104104"
+    ],
+    "0205101": [
+      "0105102",
+      "0105102",
+      "0105202",
+      "0105103"
+    ]
+  },
+  "recruit_role_cards": 3,
+  "recruit_dual_card": true,
+  "steps_per_stage": 7,
+  "audition_step": 3,
+  "reward_candidates": 3,
+  "rest_heal_ratio": 0.3,
+  "initial_relics": [
+    "0402101",
+    "0402102"
+  ],
+  "initial_records": [
+    "0701101"
+  ],
+  "record_drop_chance": 0.4,
+  "boss_grants_weapon": true,
+  "audition_card_count": 2,
+  "notes": "v0.4新局10/13/13节点；旧存档map_profile缺失或legacy7时全局保留每幕7节点。地图/敌人/奖励独立随机序列；数值按正式策划同步维护。",
+  "map_profile": "ensemble36_v1",
+  "stage_lengths": [
+    10,
+    13,
+    13
+  ],
+  "initial_gold": 70,
+  "battle_gold": 18,
+  "elite_gold": 38,
+  "boss_gold": 55,
+  "shop_card_price": 45,
+  "shop_record_price": 35,
+  "shop_relic_price": 110,
+  "shop_remove_price": 60,
+  "trial_packages": {
+    "0201101": [
+      "0101201",
+      "0101101"
+    ],
+    "0202101": [
+      "0102201",
+      "0102101"
+    ],
+    "0203101": [
+      "0103201",
+      "0103102"
+    ],
+    "0204101": [
+      "0104102",
+      "0104101"
+    ],
+    "0205101": [
+      "0105203",
+      "0105301"
+    ]
+  },
+  "run_rules_profile": "v05",
+  "content_rules_profile": "night_v1",
+  "recruit_role_cards_v05": 2,
+  "experimental_rules": {
+    "recruitment": "v05",
+    "signature": "v05",
+    "mechanics_options": {}
+  },
+  "legacy_trial_packages": {
+    "0204101": [
+      "0104302",
+      "0104101"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "rules": {
+    "repeat": "同一旅程的事件优先不重复；十种都遇见后重新抽取。",
+    "combat_reward": "事件战斗只发事件写明的奖励，不叠加普通战卡牌、遗物或唱片掉落。",
+    "progress": "事件内连续战斗使用所在地图节点的全局进度，不额外增加关数。",
+    "capacity": "唱片上限3张；获得新唱片时可选择替换一张或放弃。",
+    "cost": "扣除生命的选项要求剩余生命严格大于代价，不会直接致死。"
+  },
+  "events": [
+    {"id":"event_01","name":"商店街的可乐饼","description":"排练间隙，熟悉的香气把大家引向商店街。热乎的可乐饼还剩两种吃法。","min_party":1,"options":[
+      {"id":"croquette_heal","title":"趁热吃掉","description":"回复12点生命。","action":"heal","amount":12},
+      {"id":"croquette_max","title":"留下一份勇气","description":"生命上限增加3点；当前生命不变。","action":"max_hp","amount":3}]},
+    {"id":"event_02","name":"排练前的曲目整理","description":"散落的谱面挤满桌面。精简旧曲，或把属于现在的旋律放进歌单。","min_party":1,"options":[
+      {"id":"setlist_remove","title":"删去一段旧旋律","description":"失去6点生命，选择永久移除1张无色牌。","action":"remove_neutral","cost_hp":6},
+      {"id":"setlist_role","title":"写进伙伴的旋律","description":"从正式成员的3张专属牌中选择1张，也可放弃。","action":"role_card"}]},
+    {"id":"event_03","name":"立希的加练清单","description":"练习室的灯还亮着。清单上只写着一句话：把这一段练到满意为止。","min_party":1,"options":[
+      {"id":"practice_upgrade","title":"再练一次","description":"失去8点生命，选择升级1张角色牌；无色牌不可选。","action":"upgrade_role","cost_hp":8},
+      {"id":"practice_leave","title":"今天先到这里","description":"离开，不发生变化。","action":"leave"}]},
+    {"id":"event_04","name":"唱片试听会","description":"小小的试听角摆着不同风格的唱片。店员愿意让你交换收藏，也准备了一份惊喜。","min_party":1,"options":[
+      {"id":"listening_trade","title":"交换一张收藏","description":"选择交出1张唱片，再从3张不同的唱片中选择1张。","action":"trade_record"},
+      {"id":"listening_random","title":"接受惊喜推荐","description":"获得1张随机唱片；携带已满时选择替换或放弃。","action":"random_record"}]},
+    {"id":"event_05","name":"RiNG的临时补位","description":"演出时间临近，后台传来临时补位的请求。一场合奏，也许能让某个人找到新的演奏方式。","min_party":1,"options":[
+      {"id":"ring_accept","title":"接下补位","description":"进行1场普通战斗；胜利后选择1名正式成员，从其3张专属牌中选1张。无额外普通战利品。","action":"combat","battle_kind":"battle","reward":"targeted_role"},
+      {"id":"ring_leave","title":"婉拒邀请","description":"离开，不发生变化。","action":"leave"}]},
+    {"id":"event_06","name":"CiRCLE的压轴邀请","description":"压轴的位置空了出来。工作人员还不能确定，对面的演奏者会是哪一支队伍。","min_party":1,"options":[
+      {"id":"circle_accept","title":"站上压轴舞台","description":"75%进行普通战斗，25%进行精英战斗；胜利获得1件随机遗物。无额外普通战利品。","action":"combat_roll","normal_probability":0.75,"reward":"relic"},
+      {"id":"circle_leave","title":"留待下一次","description":"离开，不发生变化。","action":"leave"}]},
+    {"id":"event_07","name":"猫咪指向的小巷","description":"一只猫回头看了看你，轻快地钻进小巷。巷子的另一头，似乎传来音乐声。","min_party":1,"options":[
+      {"id":"alley_follow","title":"跟着猫走","description":"60%直接获得1张随机唱片；40%遭遇普通战斗，胜利后获得1张随机唱片。无额外普通战利品。","action":"alley_roll","record_probability":0.6},
+      {"id":"alley_leave","title":"回到主路","description":"离开，不发生变化。","action":"leave"}]},
+    {"id":"event_08","name":"借来的谱面","description":"谱夹里夹着一段尚未同行的旋律。借来演奏一会儿，或者把注意力留给身边的伙伴。","min_party":1,"options":[
+      {"id":"score_borrow","title":"借来试一试","description":"选择1名未入队角色，临时获得其2张专属牌；下一位面招募同角色则保留，否则归还。不会正式入队或增加基础能量。","action":"borrow_role"},
+      {"id":"score_current","title":"继续打磨合奏","description":"从正式成员的3张专属牌中选择1张，也可放弃。","action":"role_card"}]},
+    {"id":"event_09","name":"未完成的合奏笔记","description":"笔记上的两个名字被一条线连在一起。把这一段补完，也许就能听见彼此的回应。","min_party":2,"options":[
+      {"id":"notes_dual","title":"补上彼此的回应","description":"从当前正式成员的个人牌中选择1张，也可放弃。","action":"role_card"},
+      {"id":"notes_upgrade","title":"先练好自己的部分","description":"选择升级1张尚未升级的角色牌。","action":"upgrade_role","cost_hp":0}]},
+    {"id":"event_10","name":"观众的安可呼声","description":"灯光将熄，观众却迟迟不愿散去。再演一首，或许还会有更热烈的回应。","min_party":1,"options":[
+      {"id":"encore_accept","title":"回应安可","description":"先进行1场普通战斗，胜利后获得1次卡牌三选一；之后可离开，或追加1场精英战斗再获1件遗物。最多2战，无额外普通战利品。","action":"combat","battle_kind":"battle","reward":"encore_first"},
+      {"id":"encore_leave","title":"向观众道别","description":"离开，不发生变化。","action":"leave"}]}
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "status": "CANDIDATE — 第一版流程UI样板，待用户审阅",
+  "colors": {
+    "primary": "#f45191",
+    "info": "#24b5da",
+    "text": "#29364d",
+    "paper": "#ffffff",
+    "background": "#f7fbff"
+  },
+  "button": {
+    "source_size": [
+      320,
+      72
+    ],
+    "recommended_9slice_margins": [
+      18,
+      18,
+      18,
+      18
+    ],
+    "label_baked_in": false,
+    "states": [
+      "primary-normal",
+      "primary-hover",
+      "primary-pressed",
+      "primary-disabled",
+      "secondary-normal",
+      "secondary-hover",
+      "secondary-pressed",
+      "secondary-disabled"
+    ]
+  },
+  "panel": {
+    "source_size": [
+      960,
+      640
+    ],
+    "recommended_9slice_margins": [
+      26,
+      26,
+      26,
+      26
+    ]
+  },
+  "icons": {
+    "count": 28,
+    "viewbox": [
+      0,
+      0,
+      24,
+      24
+    ],
+    "stroke": 1.7,
+    "format": "SVG"
+  },
+  "constraints": [
+    "本轮不做封面或标题主界面",
+    "角色库必须可扩展，当前5个母版只为内容样本",
+    "不批量生成卡牌插画",
+    "卡牌框架沿用已确认的大插画票券方向",
+    "唱片默认无常驻名称，悬停/焦点显示详情",
+    "MyGO五点罗盘不等同于全角色人数上限"
+  ],
+  "interaction_scope": "纯本地界面样板；导航、选择、悬停与确认反馈用于审阅，不接游戏存档。"
+}

@@ -1,0 +1,101 @@
+{
+  "purpose": "确定性结算期望；不是策划源，不在正常奖励池加载。",
+  "cases": [
+    {
+      "name": "爱音双段读取伤前力量，整张牌后叠1",
+      "card_id": "0102101",
+      "strength": {"0202101": 2},
+      "enemy_exposed": 0,
+      "expected_damage_segments": [6, 6],
+      "expected_anon_strength_after": 3
+    },
+    {
+      "name": "哈读取爱音力量，跳过百分比乘区",
+      "card_id": "0102199",
+      "strength": {"0202101": 2},
+      "amp": 0.2,
+      "enemy_exposed": 3,
+      "expected_damage_segments": [3],
+      "expected_anon_strength_after": 3,
+      "expected_card_destination": "exhaust"
+    },
+    {
+      "name": "角色力量互不共享",
+      "card_id": "0104101",
+      "strength": {"0202101": 20, "0204101": 1},
+      "enemy_exposed": 0,
+      "expected_damage_segments": [7]
+    },
+    {
+      "name": "无色攻击不读取任一角色力量",
+      "card_id": "0100101",
+      "strength": {"0202101": 20, "0201101": 10},
+      "enemy_exposed": 2,
+      "expected_damage_segments": [8]
+    },
+    {
+      "name": "条件伤害并入基础值后逐段取整",
+      "card_id": "0101101",
+      "strength": {"0201101": 2},
+      "enemy_exposed": 1,
+      "expected_damage_segments": [14]
+    },
+    {
+      "name": "看破同牌快照且攻击不减层",
+      "card_id": "0102101",
+      "strength": {"0202101": 2},
+      "enemy_exposed": 2,
+      "expected_damage_segments": [8, 8],
+      "expected_exposed_after_attack": 2,
+      "expected_exposed_after_enemy_phase": 1
+    },
+    {
+      "name": "固定加伤仅首段",
+      "card_id": "0102101",
+      "strength": {"0202101": 2},
+      "flat": 2,
+      "enemy_exposed": 2,
+      "expected_damage_segments": [11, 8]
+    },
+    {
+      "name": "看破加法基础缩放后做乘区",
+      "card_id": "0101102",
+      "strength": {"0201101": 2},
+      "enemy_exposed": 3,
+      "expected_damage_segments": [37]
+    },
+    {
+      "name": "唱片直伤忽略角色力量和看破",
+      "record_id": "0704101",
+      "strength": {"0202101": 20},
+      "amp": 0.2,
+      "enemy_exposed": 3,
+      "expected_damage_segments": [12]
+    },
+    {
+      "name": "唱片力量只修改被选角色且只撤销自身来源",
+      "record_id": "0705101",
+      "target_character": "0204101",
+      "strength": {"0202101": 3, "0204101": 1},
+      "expected_strength_after_record": {"0202101": 3, "0204101": 3},
+      "expected_strength_after_expiry": {"0202101": 3, "0204101": 1}
+    },
+    {
+      "name": "多段乐奈牌只协同一次",
+      "card_id": "0104102",
+      "strength": {"0204101": 0},
+      "cat_base_damage": 2,
+      "cat_next_bonus": 4,
+      "expected_damage_segments": [4, 4],
+      "expected_cat_segments": [6]
+    },
+    {
+      "name": "双色直接触发一次对应羁绊",
+      "card_id": "dual_0305101",
+      "expected_bond_count_delta": 1,
+      "expected_block_delta": 2,
+      "expected_energy_from_effects": 1,
+      "expected_flat_delta": 2
+    }
+  ]
+}

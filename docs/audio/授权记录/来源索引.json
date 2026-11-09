@@ -1,0 +1,29 @@
+{
+  "impact": {
+    "title": "Impact Sounds",
+    "author": "Kenney",
+    "url": "https://kenney.nl/assets/impact-sounds",
+    "download": "https://kenney.nl/media/pages/assets/impact-sounds/87b4ddecda-1677589768/kenney_impact-sounds.zip",
+    "license": "CC0-1.0",
+    "checked_date": "2026-10-18",
+    "archive_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8"
+  },
+  "interface": {
+    "title": "Interface Sounds",
+    "author": "Kenney",
+    "url": "https://kenney.nl/assets/interface-sounds",
+    "download": "https://kenney.nl/media/pages/assets/interface-sounds/fa43c1dd4d-1677589452/kenney_interface-sounds.zip",
+    "license": "CC0-1.0",
+    "checked_date": "2026-10-18",
+    "archive_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+  },
+  "casino": {
+    "title": "Casino Audio",
+    "author": "Kenney",
+    "url": "https://kenney.nl/assets/casino-audio",
+    "download": "https://kenney.nl/media/pages/assets/casino-audio/2472606a04-1721639069/kenney_casino-audio.zip",
+    "license": "CC0-1.0",
+    "checked_date": "2026-10-18",
+    "archive_sha256": "f36250766ac5bc378c13708ddf12a23a8e54a3251f8d482c7536e51b5dbafa18"
+  }
+}

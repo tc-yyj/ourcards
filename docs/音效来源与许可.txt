@@ -1,0 +1,14 @@
+﻿OurCards 音效来源与许可（SFX001，首次接入v0.5.3）
+
+本版包含14个短音效，来自已交接并校验的 OurCards_音效候选_v01 包（SFX001）。
+13个成品WAV由Kenney的CC0免费音效转换、裁剪或调节音量；选用了12个原始素材。
+来源：
+Kenney Impact Sounds — https://kenney.nl/assets/impact-sounds
+Kenney Interface Sounds — https://kenney.nl/assets/interface-sounds
+Kenney Casino Audio — https://kenney.nl/assets/casino-audio
+CC0： https://creativecommons.org/publicdomain/zero/1.0/
+原授权记录、原素材映射和各WAV校验值保存在源码包 docs/audio/ 内。
+
+bond_link_01.wav 为本项目自制的确定性拨弦合成音（D4/A4/D5），不含第三方录音或现成歌曲；其来源说明保存在 docs/audio/授权记录/自制拨弦说明.txt，不将其归入Kenney授权。
+
+本版未加入背景音乐。命中、格挡、治疗、回能与羁绊音效为首次可玩接入，主观混音仍可随试玩调整。
