@@ -463,15 +463,18 @@ func _run_header(layout: VBoxContainer) -> void:
 	map_button.name = "HUDMap"
 	map_button.tooltip_text = "查看当前位面的完整路线"
 	map_button.pressed.connect(_show_route_overview)
+	_flatten_hud_action(map_button)
 	row.add_child(map_button)
 	var deck := UISkin.button("▱ %d" % run.deck.size(),UISkin.BLUE,42)
 	deck.name = "HUDDeck"
 	deck.tooltip_text = "查看本局牌组"
 	deck.pressed.connect(_show_deck)
+	_flatten_hud_action(deck)
 	row.add_child(deck)
 	if battle:
 		var log_button := UISkin.button("记录",Color("a391bd"),42)
 		log_button.pressed.connect(_show_battle_log)
+		_flatten_hud_action(log_button)
 		row.add_child(log_button)
 	var inventory := UISkin.button("物品", UISkin.BLUE, 42)
 	inventory.name = "HUDInventory"
@@ -485,8 +488,22 @@ func _run_header(layout: VBoxContainer) -> void:
 	settings.name = "HUDSettings"
 	settings.tooltip_text = "设置与保存"
 	settings.pressed.connect(_show_settings)
+	_flatten_hud_action(settings)
 	row.add_child(settings)
 	_relic_strip(hud)
+
+func _flatten_hud_action(button: Button) -> void:
+	# Local to secondary top-HUD entries; inventory and primary actions keep their shells.
+	for state in ["normal", "hover", "pressed", "disabled", "focus"]:
+		var style := button.get_theme_stylebox(state).duplicate() as StyleBoxFlat
+		if style == null: continue
+		style.shadow_size = 0
+		style.shadow_color = Color.TRANSPARENT
+		style.set_corner_radius_all(8)
+		style.set_border_width_all(2 if state == "focus" else 0)
+		style.bg_color = Color("edf2f7") if state == "hover" else Color("dce6ef") if state == "pressed" else Color.TRANSPARENT
+		button.add_theme_stylebox_override(state, style)
+	button.add_theme_color_override("font_pressed_color", UISkin.INK)
 
 func _stage_hud(layout: VBoxContainer) -> void:
 	var model = run.model
@@ -553,6 +570,7 @@ func _stage_hud(layout: VBoxContainer) -> void:
 	var map_button := UISkin.icon_button("map","路线总览",44)
 	map_button.name = "HUDMap"
 	map_button.pressed.connect(_show_route_overview)
+	_flatten_hud_action(map_button)
 	row.add_child(map_button)
 	var deck := UISkin.button("%d" % run.deck.size(),UISkin.BLUE,44)
 	deck.name = "HUDDeck"
@@ -560,9 +578,11 @@ func _stage_hud(layout: VBoxContainer) -> void:
 	deck.add_theme_constant_override("icon_max_width",22)
 	deck.tooltip_text = "查看本局牌组"
 	deck.pressed.connect(_show_deck)
+	_flatten_hud_action(deck)
 	row.add_child(deck)
 	var log_button := UISkin.icon_button("music","战斗记录",44)
 	log_button.pressed.connect(_show_battle_log)
+	_flatten_hud_action(log_button)
 	row.add_child(log_button)
 	var inventory := UISkin.button("物品",UISkin.BLUE,44)
 	inventory.name = "HUDInventory"
@@ -574,6 +594,7 @@ func _stage_hud(layout: VBoxContainer) -> void:
 	var settings := UISkin.icon_button("settings","设置与保存",44)
 	settings.name = "HUDSettings"
 	settings.pressed.connect(_show_settings)
+	_flatten_hud_action(settings)
 	row.add_child(settings)
 	var version := UISkin.label(_rules_version_text(),14)
 	version.name = "HUDRulesVersion"

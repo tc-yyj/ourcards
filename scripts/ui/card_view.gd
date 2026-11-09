@@ -63,9 +63,9 @@ func _build() -> void:
 	card_style.content_margin_right = 11
 	card_style.content_margin_top = 7
 	card_style.content_margin_bottom = 8
-	card_style.shadow_color = Color(0.16, 0.30, 0.44, 0.19)
-	card_style.shadow_size = 5
-	card_style.shadow_offset = Vector2(0, 4)
+	card_style.shadow_color = Color(0.16, 0.30, 0.44, 0.08)
+	card_style.shadow_size = 2
+	card_style.shadow_offset = Vector2(0, 2)
 	add_theme_stylebox_override("panel", card_style)
 	mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	tooltip_text = str(card_data.get("name", "")) + "\n" + str(card_data.get("description", card_data.get("source_description", "")))
@@ -217,20 +217,10 @@ func _build() -> void:
 
 func _draw() -> void:
 	if size.x < 20 or size.y < 30: return
-	# Two ticket edges carry both owners without an ownership banner over the art.
+	# The frame retains owner colors; decorative perforations and notches are omitted.
 	draw_rect(Rect2(4,11,size.x-8,41),accent.lightened(.96))
 	draw_line(Vector2(4, 28), Vector2(4, size.y - 27), accent, 4.0, true)
 	draw_line(Vector2(size.x - 4, 28), Vector2(size.x - 4, size.y - 27), secondary_accent, 4.0, true)
-	for y in range(63,int(size.y-43),7):
-		draw_line(Vector2(3,y),Vector2(7,y),Color(1,1,1,.82),2,true)
-	# A perforated stub and tiny concert ticks are part of the approved ticket frame.
-	for x in range(14,int(size.x-12),7):
-		draw_line(Vector2(x,size.y-33),Vector2(x+3,size.y-33),accent.lightened(.57),1,true)
-	for i in range(3):
-		draw_circle(Vector2(size.x-13-i*6,13),1.4,secondary_accent.lightened(.14))
-	for side in [0.0, size.x]:
-		draw_circle(Vector2(side, size.y - 34), 5.0, Color("f5fbff"))
-		draw_arc(Vector2(side, size.y - 34), 5.0, -PI * .5 if side == 0.0 else PI * .5, PI * .5 if side == 0.0 else PI * 1.5, 12, accent if side == 0.0 else secondary_accent, 1.0, true)
 	if bool(card_data.get("special_link", false)) or card_data.get("owner_ids", []).size() > 1:
 		# A paired corner mark distinguishes special links without restoring the
 		# ownership/portrait row removed by the user's approved card structure.

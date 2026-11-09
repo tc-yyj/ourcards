@@ -99,15 +99,21 @@ static func ink_icon(key: String) -> Texture2D:
 	var clean := str(ICON_ALIASES.get(key.to_lower(), key.to_lower()))
 	return _texture(ROOT + "icons_ink/" + clean + ".svg")
 
+static func _card_art_base_name(name: String) -> String:
+	# Only the standard trailing upgrade marker is normalized; names still gate IDs.
+	return name.trim_suffix("+") if name.ends_with("+") else name
+
 static func card_texture(card: Dictionary) -> Texture2D:
 	if card.get("illustration_texture") is Texture2D:
 		return card.get("illustration_texture") as Texture2D
 	var id := str(card.get("id", card.get("card_id", "")))
+	var raw_name := str(card.get("name", ""))
+	var base_name := _card_art_base_name(raw_name)
 	if OTHER_CARD_REFS.has(id):
 		var other_ref: Dictionary = OTHER_CARD_REFS[id]
-		if str(card.get("name","")) in [str(other_ref.name),str(other_ref.name)+"+"]:
+		if base_name == str(other_ref.name):
 			return _texture("res://assets/art_other_card_ref_20261109_v04/"+str(other_ref.file))
-	if SOYO_CARD_NAMES.has(id) and str(card.get("name","")) in [str(SOYO_CARD_NAMES[id]),str(SOYO_CARD_NAMES[id])+"+"]:
+	if SOYO_CARD_NAMES.has(id) and base_name == str(SOYO_CARD_NAMES[id]):
 		return _texture("res://assets/art_soyo_card_ref_20261108_v02/"+str(SOYO_CARD_REF_FILES[id]))
 	if id == "0103199":
 		var form_art: Dictionary = night_catalog().get("cards", {}).get("0103199", {})
@@ -116,13 +122,7 @@ static func card_texture(card: Dictionary) -> Texture2D:
 	var entry: Dictionary = night_catalog().get("cards", {}).get(id, {})
 	var path := str(entry.get("path", ""))
 	var names: Array = entry.get("card_names", [])
-	var name_matches := names.is_empty() or str(card.get("name", "")) in names
-	# This is the same authored transformation card after the standard upgrade
-	# suffix. Keep every other card's exact-name protection intact.
-	if id == "0103302" and str(card.get("name", "")) == "魔法少女！变身+" and names.has("魔法少女！变身"):
-		name_matches = true
-	if id == "0105205" and str(card.get("name", "")) == "打工夜班+" and names.has("打工夜班"):
-		name_matches = true
+	var name_matches := names.is_empty() or base_name in names
 	if path.begins_with("res://assets/art") and name_matches:
 		return _texture(path)
 	# The old score-handover illustration was authored for the old card topic.
