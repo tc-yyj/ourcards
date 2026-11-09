@@ -1,6 +1,8 @@
 # OurCards 战斗样板同步说明
 
-本工程用于试跑“公司保存修改、另一台电脑接着修改和运行”的流程。当前只连接本机模拟的中转仓库，未上传到互联网，也没有连接家里的电脑。本机第二副本用于验证克隆和交接，不能代替真正的异地副本或独立备份。
+本工程用于“公司保存修改、另一台电脑接着修改和运行”。正式同步目标为 GitHub 私有仓库：<https://github.com/tc-yyj/ourcards>。家里电脑需要首次克隆此仓库后再继续开发。
+
+此前位于 `_git_sync_local` 的本地中转和第二副本是历史演练环境。原本地中转保留为 `local-pilot` 远端；日常的 `origin` 指向 GitHub，开工和收工脚本使用 GitHub。
 
 ## 日常使用
 
@@ -30,20 +32,15 @@ node tools/sync-check.cjs
 
 原有 `tools/verify_engine.cjs` 等维护工具仍可能依赖仓库外的正式 baseline、当前用户的 Playwright/Edge 路径；`assets/characters/process_sprites.py` 仍依赖原制作环境。这些工具的原行为保留，跨机器运行前需单独配置对应依赖。
 
-## 以后接入真正的远程私有仓库
+## 家里电脑首次接入 GitHub
 
-先在选定的平台创建空的私有仓库，再在本工程目录执行下面命令，把示例地址换成实际仓库地址：
-
-```powershell
-git remote set-url origin https://your-git-host/your-account/ourcards-battle.git
-git push -u origin main
-```
-
-在家里的电脑安装 Git 和 LFS、登录拥有仓库权限的账号，然后克隆该地址。LFS 素材也必须下载完成：
+在家里的电脑安装 Git 和 LFS，用拥有仓库权限的账号完成首次登录，然后在选好的游戏存放目录克隆。LFS 素材也必须下载完成：
 
 ```powershell
 git lfs install
-git clone https://your-git-host/your-account/ourcards-battle.git
+git clone https://github.com/tc-yyj/ourcards.git
+cd ourcards
+git lfs pull
 ```
 
 克隆完成后可运行独立副本检查，再打开游戏。家里的存放路径可以不同，游戏和新增同步脚本都按自身位置查找文件。提交署名使用“魔笛”；另一台电脑需配置自己的 Git 作者名和邮箱。
