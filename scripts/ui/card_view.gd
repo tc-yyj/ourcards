@@ -146,7 +146,7 @@ func _build() -> void:
 	art_holder.add_child(art_texture)
 	art_texture.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	art_texture.texture = ArtAssets.card_texture(card_data)
-	if art_texture.texture != null and (str(art_texture.texture.resource_path).begins_with("res://assets/art_night005/") or str(art_texture.texture.resource_path).begins_with("res://assets/art_soyo_20261108/") or str(art_texture.texture.resource_path).begins_with("res://assets/art_soyo_card_ref_20261108_v02/") or str(art_texture.texture.resource_path).begins_with("res://assets/art_other_card_ref_20261109_v04/")):
+	if art_texture.texture != null and (str(art_texture.texture.resource_path).begins_with("res://assets/art_night005/") or str(art_texture.texture.resource_path).begins_with("res://assets/art_soyo_20261108/") or str(art_texture.texture.resource_path).begins_with("res://assets/art_soyo_card_ref_20261108_v02/") or str(art_texture.texture.resource_path).begins_with("res://assets/art_other_card_ref_20261109_v04/") or str(art_texture.texture.resource_path).begins_with("res://assets/art_polish_20261109/")):
 		# Preserve all delivered face/hand/focal bounds, including the parfait glass
 		# at the lower image edge. Letterbox rather than silently crop delivered framing.
 		art_texture.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED

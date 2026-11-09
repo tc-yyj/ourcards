@@ -7,6 +7,7 @@ const NightCatalog = preload("res://scripts/ui/night_art_catalog.gd")
 const ROOT := "res://assets/art_ui027/"
 const SOYO_CARD_NAMES := {"0103201":"长期素食","0103202":"伯爵红茶","0103203":"跟我回去！","0103301":"惊世一跪","0103101":"为什么要演奏春日影！","0103204":"飞鸟山战役","0103102":"熬夜","0103302":"魔法少女！变身","0103205":"欧内该！瓦达西，","0103206":"复式高层，望海临江","0103199":"魔法少女！飞踢"}
 const SOYO_CARD_REF_FILES := {"0103201":"SOYO-REF-0103201-v02.png","0103202":"SOYO-REF-0103202-v02.jpg","0103203":"SOYO-REF-0103203-v02.png","0103301":"SOYO-REF-0103301-v02.png","0103101":"SOYO-REF-0103101-v02.png","0103204":"SOYO-REF-0103204-v02.png","0103102":"SOYO-REF-0103102-v02.jpg","0103302":"SOYO-REF-0103302-v02.png","0103205":"SOYO-REF-0103205-v02.png","0103206":"SOYO-REF-0103206-v02.png","0103199":"SOYO-REF-0103199-v02.png"}
+const POLISH_CARD_REFS := {"0100101":{"name":"邦邦？启动！","file":"CARD-0100101-START-v01.png"},"0100201":{"name":"格挡","file":"CARD-0100201-GUARD-v01.png"},"0100211":{"name":"那我呢？","file":"APPROVED-0100211-v01.png"},"0100213":{"name":"人生还长，总能重来","file":"APPROVED-0100213-v01.png"},"0100302":{"name":"我们是MyGO！","file":"APPROVED-0100302-v01.png"},"0104102":{"name":"猫，猫，猫","file":"APPROVED-0104102-v01.png"},"0104105":{"name":"无趣的女孩子","file":"APPROVED-0104105-v01.png"},"0104301":{"name":"猫猫只想爽弹","file":"APPROVED-0104301-v01.png"},"0105201":{"name":"拉黑恶评","file":"RENAME-0105201-LAHEI-v02.png"},"0105205":{"name":"打工夜班","file":"UI-B001_0105205_夜班_动画风格协调_v01.png"}}
 const OTHER_CARD_REFS := {
 	"0100202":{"name":"你听我解释！","file":"CARD-REF-0100202-v04.png"},
 	"0100206":{"name":"客服小祥","file":"CARD-REF-0100206-v04.png"},
@@ -109,6 +110,10 @@ static func card_texture(card: Dictionary) -> Texture2D:
 	var id := str(card.get("id", card.get("card_id", "")))
 	var raw_name := str(card.get("name", ""))
 	var base_name := _card_art_base_name(raw_name)
+	if POLISH_CARD_REFS.has(id):
+		var polish_ref: Dictionary = POLISH_CARD_REFS[id]
+		if base_name == str(polish_ref.name):
+			return _texture("res://assets/art_polish_20261109/"+str(polish_ref.file))
 	if OTHER_CARD_REFS.has(id):
 		var other_ref: Dictionary = OTHER_CARD_REFS[id]
 		if base_name == str(other_ref.name):
