@@ -113,7 +113,9 @@ func _build() -> void:
 	cost.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	cost.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	cost_ring.add_child(cost)
-	var title := UISkin.wrapped(str(card_data.get("name", "卡牌")), 22 if not compact else 20, Color("263653"))
+	# Runtime definitions may encode the standard upgrade only in the + name.
+	var upgraded_title := bool(card_data.get("upgraded", false)) or bool(card_data.get("preview_upgraded", false)) or str(card_data.get("name", "")).ends_with("+")
+	var title := UISkin.wrapped(str(card_data.get("name", "卡牌")), 22 if not compact else 20, Color("218547") if upgraded_title else Color("263653"))
 	title.add_theme_font_override("font",heavy_font)
 	title_label = title
 	title.vertical_alignment = VERTICAL_ALIGNMENT_CENTER

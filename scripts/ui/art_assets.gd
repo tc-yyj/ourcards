@@ -121,6 +121,8 @@ static func card_texture(card: Dictionary) -> Texture2D:
 	# suffix. Keep every other card's exact-name protection intact.
 	if id == "0103302" and str(card.get("name", "")) == "魔法少女！变身+" and names.has("魔法少女！变身"):
 		name_matches = true
+	if id == "0105205" and str(card.get("name", "")) == "打工夜班+" and names.has("打工夜班"):
+		name_matches = true
 	if path.begins_with("res://assets/art") and name_matches:
 		return _texture(path)
 	# The old score-handover illustration was authored for the old card topic.
