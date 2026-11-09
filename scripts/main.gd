@@ -690,7 +690,7 @@ func _title(body: VBoxContainer) -> void:
 	var journey := UISkin.wrapped("从一个人的起步，\n到三个人的合奏。",35,Color("8fa4ba"))
 	stage.add_child(journey)
 	_set_rect(journey,Vector2(.56,.64),Vector2(.91,.85))
-	body.add_child(UISkin.label("Our Cards 1.0  ·  三位面冒险  ·  五位角色  ·  共享牌组  ·  羁绊连携  ·  最低窗口960×540，画面保持16:9",18,UISkin.MUTED))
+	body.add_child(UISkin.label("Our Cards 1.1  ·  三位面冒险  ·  五位角色  ·  共享牌组  ·  羁绊连携  ·  最低窗口960×540，画面保持16:9",18,UISkin.MUTED))
 
 func _new_game() -> void:
 	audio.play()
